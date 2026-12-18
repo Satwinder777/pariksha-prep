@@ -1,0 +1,186 @@
+{
+  "id": "chandigarh-police-constable-it",
+  "category": "police-defence",
+  "name": {
+    "en": "Chandigarh Police Constable (Executive) – IT 2024",
+    "hi": "चंडीगढ़ पुलिस कांस्टेबल (कार्यकारी) – आईटी 2024"
+  },
+  "short_name": {
+    "en": "Chandigarh Police Constable (IT)",
+    "hi": "चंडीगढ़ पुलिस कांस्टेबल (आईटी)"
+  },
+  "conducting_body": {
+    "en": "Chandigarh Police",
+    "hi": "चंडीगढ़ पुलिस"
+  },
+  "description": {
+    "en": "Direct recruitment to 144 temporary posts of Constable (Executive)(IT) under domain specialization \"IT Support\" (Group C, Central Pay Level-3 as per 7th CPC, Rs. 21,700–69,100 per Standing Order 57/2024). Selection comprises a single-session OMR Sheet-based Written Exam with Tier-I (100 marks, 2 hours; qualifying cutoff: General 40%, SC/OBC 35%, ESM 30%) and Tier-II IT Support (50 marks, 1 hour), followed by qualifying Physical Endurance & Measurement Test (PE&MT @10x vacancies), dope test, document verification, and medical examination. Only timed written stages are modeled below.",
+    "hi": "डोमेन विशेषज्ञता \"आईटी सपोर्ट\" के अंतर्गत कांस्टेबल (कार्यकारी)(आईटी) के 144 अस्थायी पदों (ग्रुप सी, 7वें वेतन आयोग लेवल-3, स्थायी आदेश 57/2024 के अनुसार ₹21,700–69,100) पर सीधी भर्ती। चयन में एकल सत्र में OMR आधारित लिखित परीक्षा शामिल है: टियर-I (100 अंक, 2 घंटे; अर्हक कट-ऑफ: सामान्य 40%, एससी/ओबीसी 35%, ईएसएम 30%) और टियर-II आईटी सपोर्ट (50 अंक, 1 घंटा), जिसके बाद अर्हक शारीरिक दक्षता एवं माप परीक्षण (PE&MT, रिक्तियों के 10 गुना अभ्यर्थी), डोप टेस्ट, दस्तावेज़ सत्यापन और चिकित्सा परीक्षण होते हैं। नीचे केवल समयबद्ध लिखित चरण दर्शाए गए हैं।"
+  },
+  "stages": [
+    {
+      "id": "tier-1",
+      "name": {
+        "en": "Tier-I: General Aptitude OMR Written Test",
+        "hi": "टियर-I: सामान्य योग्यता ओएमआर लिखित परीक्षा"
+      },
+      "duration_min": 120,
+      "sectional_timing": false,
+      "sectional_lock": false,
+      "sections": [
+        {
+          "id": "tier-1-composite",
+          "name": {
+            "en": "General Knowledge / Current Affairs, Reasoning & Numerical Ability (subject-wise question split not specified in official notice)",
+            "hi": "सामान्य ज्ञान / समसामयिकी, तर्कशक्ति एवं संख्यात्मक योग्यता (आधिकारिक सूचना में विषयवार प्रश्न विभाजन निर्दिष्ट नहीं)"
+          },
+          "questions": 100,
+          "marks_per_q": 1,
+          "negative": 0.25
+        }
+      ]
+    },
+    {
+      "id": "tier-2",
+      "name": {
+        "en": "Tier-II: Domain Specialization Test (IT Support)",
+        "hi": "टियर-II: डोमेन विशेषज्ञता परीक्षा (आईटी सपोर्ट)"
+      },
+      "duration_min": 60,
+      "sectional_timing": false,
+      "sectional_lock": false,
+      "sections": [
+        {
+          "id": "it-support",
+          "name": {
+            "en": "Domain Specialization: IT Support (Software & Hardware)",
+            "hi": "डोमेन विशेषज्ञता: आईटी सपोर्ट (सॉफ्टवेयर एवं हार्डवेयर)"
+          },
+          "questions": 50,
+          "marks_per_q": 1,
+          "negative": 0.25
+        }
+      ]
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "en": "As on 23.01.2024: 18–25 years (General), 18–28 years (OBC, +3 yrs), 18–30 years (SC, +5 yrs). Relaxations: Ex-Servicemen up to 45 years; Chandigarh Home Guard Volunteers (continuous 2+ yrs) 2–7 years based on service length; Wards of Chandigarh Police employees 2 yrs (serving/retired) or 3 yrs (died in service); Departmental candidates up to 40 years.",
+      "hi": "23.01.2024 को आयु: 18–25 वर्ष (सामान्य), 18–28 वर्ष (ओबीसी, +3 वर्ष), 18–30 वर्ष (एससी, +5 वर्ष)। छूट: भूतपूर्व सैनिक अधिकतम 45 वर्ष तक; चंडीगढ़ होम गार्ड स्वयंसेवक (2+ वर्ष निरंतर सेवा) सेवा अवधि के अनुसार 2–7 वर्ष; चंडीगढ़ पुलिस कर्मियों के आश्रित 2 वर्ष (सेवारत/सेवानिवृत्त) या 3 वर्ष (सेवा में दिवंगत); विभागीय अभ्यर्थी 40 वर्ष तक।"
+    },
+    "qualification": {
+      "en": "Bachelor's (min 3 years) or Master's (min 2 years) degree in Computer Science, Electronics, Instrumentation, Communication, Information Technology, Mechatronics, Computer Applications, Data Sciences, or Computer Sciences & allied fields from a recognized Central/State Govt. & AICTE/UGC approved institution; OR AMIE (Section A and B) in Computer Science. Mandatory for male candidates of all categories: valid driving license for both two-wheelers and four-wheelers as on application date. Mandatory entry-level ICT course per Chandigarh Administration letter dated 25.11.2019.",
+      "hi": "मान्यता प्राप्त केंद्र/राज्य सरकार एवं AICTE/UGC अनुमोदित संस्थान से कंप्यूटर साइंस, इलेक्ट्रॉनिक्स, इंस्ट्रूमेंटेशन, कम्युनिकेशन, सूचना प्रौद्योगिकी, मेक्ट्रोनिक्स, कंप्यूटर एप्लीकेशन, डेटा साइंस या कंप्यूटर साइंस व संबद्ध क्षेत्रों में स्नातक (न्यूनतम 3 वर्ष) या स्नातकोत्तर (न्यूनतम 2 वर्ष) डिग्री; अथवा कंप्यूटर साइंस में AMIE (सेक्शन A एवं B)। आवेदन तिथि को सभी वर्गों के पुरुष अभ्यर्थियों के लिए दोपहिया व चारपहिया वाहन का वैध ड्राइविंग लाइसेंस अनिवार्य। चंडीगढ़ प्रशासन के पत्र दिनांक 25.11.2019 के अनुसार प्रवेश स्तर पर ICT पाठ्यक्रम अनिवार्य।"
+    },
+    "fee": {
+      "en": "Unreserved & OBC: Rs. 1,000; SC & EWS: Rs. 800; Ex-Servicemen (ESM): Exempted (bank/intermediary collection or processing charges payable in addition).",
+      "hi": "अनारक्षित एवं ओबीसी: ₹1,000; अनुसूचित जाति एवं ईडब्ल्यूएस: ₹800; भूतपूर्व सैनिक (ESM): शुल्क मुक्त (बैंक/मध्यस्थ प्रभार अतिरिक्त देय)।"
+    },
+    "vacancies": {
+      "en": "144 temporary posts (IT Support): General 65 (37 Male, 21 Female, 7 Ex-SM), SC 27 (15 Male, 9 Female, 3 Ex-SM), OBC 39 (22 Male, 13 Female, 4 Ex-SM), EWS 13 (8 Male, 5 Female). Total: 82 Male, 48 Female, 14 Ex-SM.",
+      "hi": "144 अस्थायी पद (आईटी सपोर्ट): सामान्य 65 (37 पुरुष, 21 महिला, 7 ईएसएम), अनुसूचित जाति 27 (15 पुरुष, 9 महिला, 3 ईएसएम), ओबीसी 39 (22 पुरुष, 13 महिला, 4 ईएसएम), ईडब्ल्यूएस 13 (8 पुरुष, 5 महिला)। कुल: 82 पुरुष, 48 महिला, 14 भूतपूर्व सैनिक।"
+    },
+    "source": "Chandigarh Police Recruitment Notice (Constable Executive IT 2024, Pages 1–2) & Standing Order No. 57/2024 (Page 12)",
+    "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+    "last_verified": "2026-12-18"
+  },
+  "important_links": [
+    {
+      "id": "official-page",
+      "label": {
+        "en": "Chandigarh Police Constable (Executive) – IT Official Recruitment Page",
+        "hi": "चंडीगढ़ पुलिस कांस्टेबल (कार्यकारी) – आईटी आधिकारिक भर्ती पृष्ठ"
+      },
+      "url": "https://portal.chandigarhpolice.gov.in/public/Pages/recruitment-of-constables-executive-it",
+      "kind": "official-site",
+      "source": "Chandigarh Police Official Portal",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/Pages/recruitment-of-constables-executive-it",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "recruitment-notice",
+      "label": {
+        "en": "Recruitment Notice for 144 Posts of Constable (Executive)(IT) 2024 (PDF)",
+        "hi": "कांस्टेबल (कार्यकारी)(आईटी) के 144 पदों हेतु भर्ती सूचना 2024 (पीडीएफ)"
+      },
+      "url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+      "kind": "notification",
+      "source": "Chandigarh Police Recruitment Notice 2024",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "standing-order",
+      "label": {
+        "en": "Standing Order No. 57/2024 — Recruitment of Constables (Executive)(IT) (PDF)",
+        "hi": "स्थायी आदेश सं. 57/2024 — कांस्टेबल (कार्यकारी)(आईटी) भर्ती (पीडीएफ)"
+      },
+      "url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/standing_order_IT_57_2024_44c24.pdf",
+      "kind": "other",
+      "source": "Chandigarh Police Standing Order No. 57/2024",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/standing_order_IT_57_2024_44c24.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "tier-2-syllabus",
+      "label": {
+        "en": "Official Tier-II Syllabus — IT Support (PDF)",
+        "hi": "आधिकारिक टियर-II पाठ्यक्रम — आईटी सपोर्ट (पीडीएफ)"
+      },
+      "url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/TierIISyllabus_IT_2024_1c9b8.pdf",
+      "kind": "syllabus",
+      "source": "Chandigarh Police Tier-II Syllabus PDF (Annexure)",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/TierIISyllabus_IT_2024_1c9b8.pdf",
+      "last_verified": "2026-12-18"
+    }
+  ],
+  "important_dates": [
+    {
+      "id": "notification-published",
+      "label": {
+        "en": "Date of Advertisement Publication & Opening of Online Application",
+        "hi": "विज्ञापन प्रकाशन एवं ऑनलाइन आवेदन प्रारंभ तिथि"
+      },
+      "date": "2024-01-23",
+      "source": "Chandigarh Police Recruitment Notice 2024 (Page 1)",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "application-end",
+      "label": {
+        "en": "Closing Date for Submission of Online Application (till 11:59 PM)",
+        "hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि (रात 11:59 बजे तक)"
+      },
+      "date": "2024-02-13",
+      "source": "Chandigarh Police Recruitment Notice 2024 (Page 1)",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "written-exam-tentative",
+      "label": {
+        "en": "Tentative Date of Written Exam (Tier-I & Tier-II)",
+        "hi": "लिखित परीक्षा (टियर-I एवं टियर-II) की संभावित तिथि"
+      },
+      "date": "2024-03-03",
+      "source": "Chandigarh Police Recruitment Notice 2024 (Page 1)",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "pemt-tentative",
+      "label": {
+        "en": "Tentative Schedule of Physical Efficiency & Measurement Test (PE&MT)",
+        "hi": "शारीरिक दक्षता एवं माप परीक्षण (PE&MT) का संभावित कार्यक्रम"
+      },
+      "date": "TODO-CONTENT: Notice Page 1 states 'Last week of March' without a specific calendar date; check official Chandigarh Police recruitment portal",
+      "source": "Chandigarh Police Recruitment Notice 2024 (Page 1)",
+      "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+      "last_verified": "2026-12-18"
+    }
+  ],
+  "status": "published",
+  "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/Recruitment_Notice_Const_IT_2024_a898c.pdf",
+  "last_verified": "2026-12-18"
+}

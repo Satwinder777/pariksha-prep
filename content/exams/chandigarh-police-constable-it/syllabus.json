@@ -1,0 +1,239 @@
+{
+  "exam_id": "chandigarh-police-constable-it",
+  "exam_ids": ["chandigarh-police-constable-it"],
+  "subjects": [
+    {
+      "id": "chd-it-tier-1-general-aptitude",
+      "name": {
+        "en": "Tier-I: General Knowledge, Reasoning & Numerical Ability (100 Questions)",
+        "hi": "टियर-I: सामान्य ज्ञान, तर्कशक्ति एवं संख्यात्मक योग्यता (100 प्रश्न)"
+      },
+      "exam_ids": ["chandigarh-police-constable-it"],
+      "chapters": [
+        {
+          "id": "chd-it-tier-1-subjects",
+          "name": {
+            "en": "Tier-I Examination Areas (per Notice Para 5 & SO 57/2024 Para 14)",
+            "hi": "टियर-I परीक्षा विषय (भर्ती सूचना पैरा 5 एवं स्थायी आदेश 57/2024 पैरा 14 के अनुसार)"
+          },
+          "exam_ids": ["chandigarh-police-constable-it"],
+          "topics": [
+            {
+              "id": "chd-it-t1-gk-ca",
+              "name": {
+                "en": "General Knowledge / Current Affairs",
+                "hi": "सामान्य ज्ञान / समसामयिकी (करेंट अफेयर्स)"
+              },
+              "description": {
+                "en": "Official notice and Standing Order 57/2024 specify General Knowledge / Current Affairs as a Tier-I subject without a granular sub-topic list or per-subject question split.",
+                "hi": "आधिकारिक सूचना और स्थायी आदेश 57/2024 में टियर-I विषय के रूप में सामान्य ज्ञान / समसामयिकी निर्दिष्ट है, किंतु विस्तृत उप-विषय सूची या विषयवार प्रश्न विभाजन नहीं दिया गया है।"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-t1-reasoning",
+              "name": {
+                "en": "Reasoning",
+                "hi": "तर्कशक्ति (रीज़निंग)"
+              },
+              "description": {
+                "en": "Official notice and Standing Order 57/2024 specify Reasoning as a Tier-I subject without a granular sub-topic list or per-subject question split.",
+                "hi": "आधिकारिक सूचना और स्थायी आदेश 57/2024 में टियर-I विषय के रूप में तर्कशक्ति निर्दिष्ट है, किंतु विस्तृत उप-विषय सूची या विषयवार प्रश्न विभाजन नहीं दिया गया है।"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-t1-numerical-ability",
+              "name": {
+                "en": "Numerical Ability",
+                "hi": "संख्यात्मक योग्यता"
+              },
+              "description": {
+                "en": "Official notice and Standing Order 57/2024 specify Numerical Ability as a Tier-I subject without a granular sub-topic list or per-subject question split.",
+                "hi": "आधिकारिक सूचना और स्थायी आदेश 57/2024 में टियर-I विषय के रूप में संख्यात्मक योग्यता निर्दिष्ट है, किंतु विस्तृत उप-विषय सूची या विषयवार प्रश्न विभाजन नहीं दिया गया है।"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chd-it-tier-2-it-support",
+      "name": {
+        "en": "Tier-II: Domain Specialization — IT Support (50 Questions)",
+        "hi": "टियर-II: डोमेन विशेषज्ञता — आईटी सपोर्ट (50 प्रश्न)"
+      },
+      "exam_ids": ["chandigarh-police-constable-it"],
+      "chapters": [
+        {
+          "id": "chd-it-software",
+          "name": {
+            "en": "Software",
+            "hi": "सॉफ्टवेयर"
+          },
+          "exam_ids": ["chandigarh-police-constable-it"],
+          "topics": [
+            {
+              "id": "chd-it-sw-computer-data-comm-terminology",
+              "name": {
+                "en": "Basic Computer / Data Communication Terminology",
+                "hi": "बुनियादी कंप्यूटर / डेटा संचार शब्दावली"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-computer-abbreviations",
+              "name": {
+                "en": "Computer Abbreviation",
+                "hi": "कंप्यूटर संक्षिप्ताक्षर"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-os-unix-linux-shell",
+              "name": {
+                "en": "Basics of OS, Unix/Linux and Shell Programming",
+                "hi": "ऑपरेटिंग सिस्टम, यूनिक्स/लिनक्स और शेल प्रोग्रामिंग की मूल बातें"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-programming-dbms",
+              "name": {
+                "en": "Programming and Database Management System (C/C++/Java, Object Oriented Programming, Data Structures through C++, .NET Technology, SQL Server, Oracle)",
+                "hi": "प्रोग्रामिंग और डेटाबेस प्रबंधन प्रणाली (C/C++/Java, ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग, C++ के माध्यम से डेटा स्ट्रक्चर, .NET टेक्नोलॉजी, SQL Server, Oracle)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-web-designing",
+              "name": {
+                "en": "Web Designing (HTML, DHTML, Java Script, Flash, Photoshop)",
+                "hi": "वेब डिज़ाइनिंग (HTML, DHTML, JavaScript, Flash, Photoshop)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-number-system",
+              "name": {
+                "en": "Number System, Hexadecimal Number System",
+                "hi": "संख्या प्रणाली, हेक्साडेसिमल संख्या प्रणाली"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-network-internet-security",
+              "name": {
+                "en": "Network Technologies and Internet (IP Addresses, Switches, TCP/IP, VPN, Firewall, Cryptography and System Security, Cyber Crimes)",
+                "hi": "नेटवर्क तकनीक एवं इंटरनेट (IP एड्रेस, स्विच, TCP/IP, VPN, फ़ायरवॉल, क्रिप्टोग्राफ़ी एवं सिस्टम सुरक्षा, साइबर अपराध)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-office-suites",
+              "name": {
+                "en": "Microsoft Office / Open Office (Word, Excel, PowerPoint, Access, Outlook)",
+                "hi": "माइक्रोसॉफ्ट ऑफिस / ओपन ऑफिस (वर्ड, एक्सेल, पावरपॉइंट, एक्सेस, आउटलुक)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-cloud-computing",
+              "name": {
+                "en": "Cloud Computing (Cloud computing concepts, cloud deployment scenarios, Security in cloud computing)",
+                "hi": "क्लाउड कंप्यूटिंग (क्लाउड कंप्यूटिंग अवधारणाएं, क्लाउड परिनियोजन परिदृश्य, क्लाउड कंप्यूटिंग में सुरक्षा)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-sw-software-testing-qm",
+              "name": {
+                "en": "Software Testing and Quality Management (Software testing, Testing techniques, Testing Process and Specialized System testing)",
+                "hi": "सॉफ्टवेयर परीक्षण एवं गुणवत्ता प्रबंधन (सॉफ्टवेयर टेस्टिंग, परीक्षण तकनीकें, परीक्षण प्रक्रिया और विशेष सिस्टम परीक्षण)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            }
+          ]
+        },
+        {
+          "id": "chd-it-hardware",
+          "name": {
+            "en": "Hardware",
+            "hi": "हार्डवेयर"
+          },
+          "exam_ids": ["chandigarh-police-constable-it"],
+          "topics": [
+            {
+              "id": "chd-it-hw-basic-electricity-conductors",
+              "name": {
+                "en": "Basic Electricity and conducting material: Current, Voltage, emf, Power generation system, Switch-plug wiring, Analyzing Conductivity of elements, Types of Conductors, Semi-Conductors (Silicon, Germanium)",
+                "hi": "बुनियादी विद्युत एवं चालक पदार्थ: धारा, वोल्टेज, ईएमएफ, विद्युत उत्पादन प्रणाली, स्विच-प्लग वायरिंग, तत्वों की चालकता का विश्लेषण, चालकों के प्रकार, अर्धचालक (सिलिकॉन, जर्मेनियम)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-ic-logic-gates",
+              "name": {
+                "en": "Integrated Circuits and Logic Gates (AND, OR, XOR, NOT, NAND, NOR and XNOR)",
+                "hi": "एकीकृत परिपथ (IC) और लॉजिक गेट्स (AND, OR, XOR, NOT, NAND, NOR एवं XNOR)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-os-maintenance-troubleshooting",
+              "name": {
+                "en": "Maintenance and Troubleshooting of Operating Systems",
+                "hi": "ऑपरेटिंग सिस्टम का रखरखाव और समस्या निवारण"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-system-utilities-drivers-cli",
+              "name": {
+                "en": "User Accounts, Windows utilities, Data backup, Protect Data from viruses, Installing, managing and troubleshooting Hardware devices and drivers, Antivirus, familiarization with DOS, CLI & Linux OS",
+                "hi": "उपयोगकर्ता खाते, विंडोज़ यूटिलिटीज़, डेटा बैकअप, वायरस से डेटा सुरक्षा, हार्डवेयर उपकरण व ड्राइवर इंस्टॉल/प्रबंधन/समस्या निवारण, एंटीवायरस, DOS, CLI व Linux OS से परिचय"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-motherboard-cpus-chipsets",
+              "name": {
+                "en": "Motherboard in detail: Nomenclature, technology, standards, AMD CPUs, Cyrix CPUs, CPU overclocking, troubleshooting, CPU problems; Chipsets: AMD chipsets, Intel chipsets, VIA chipsets, SiS chipsets, OPTi chipsets, Legacy and support ICs",
+                "hi": "मदरबोर्ड विस्तृत विवरण: नामकरण, तकनीक, मानक, AMD CPU, Cyrix CPU, CPU ओवरक्लॉकिंग, समस्या निवारण, CPU समस्याएं; चिपसेट: AMD, Intel, VIA, SiS, OPTi चिपसेट, लिगेसी एवं सपोर्ट IC"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-pc-assembly-cmos",
+              "name": {
+                "en": "PC-assembly and CMOS setup and troubleshooting: Observation of all parts of HDD, CD/DVD, and SMPS, Identification of cables and computers, Mounting Motherboard in cabinet, Installation of cards, device and connecting cables, Fitting of cabinet, CMOS-Setup Troubleshooting",
+                "hi": "पीसी असेंबली एवं CMOS सेटअप व समस्या निवारण: HDD, CD/DVD और SMPS के भागों का अवलोकन, केबल एवं कंप्यूटर भागों की पहचान, कैबिनेट में मदरबोर्ड लगाना, कार्ड व डिवाइस लगाना और केबल जोड़ना, कैबिनेट फिटिंग, CMOS-सेटअप समस्या निवारण"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-printers",
+              "name": {
+                "en": "Basic of printers: Types of Printers, Mechanism, how printer works, Inkjet printer, working of laser printer, fonts / type-faces, troubleshooting printers",
+                "hi": "प्रिंटर की मूल बातें: प्रिंटर के प्रकार, कार्यप्रणाली, प्रिंटर कैसे काम करता है, इंकजेट प्रिंटर, लेजर प्रिंटर की कार्यप्रणाली, फ़ॉन्ट/टाइप-फेस, प्रिंटर समस्या निवारण"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            },
+            {
+              "id": "chd-it-hw-regulated-power-supply-smps-ups",
+              "name": {
+                "en": "Regulated Power Supply: Basic regulated power supply using Zener Diode, Basic Switch Mode Power Supply (SMPS), Basic Uninterrupted Power Supply (UPS)",
+                "hi": "विनियमित विद्युत आपूर्ति: ज़ेनर डायोड द्वारा बुनियादी विनियमित विद्युत आपूर्ति, बेसिक स्विच मोड पावर सप्लाई (SMPS), बेसिक अनइंटरप्टेड पावर सप्लाई (UPS)"
+              },
+              "exam_ids": ["chandigarh-police-constable-it"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_url": "https://portal.chandigarhpolice.gov.in/public/attachments/uploads/files/2026-04-13/TierIISyllabus_IT_2024_1c9b8.pdf",
+  "last_verified": "2026-12-18",
+  "status": "published"
+}

@@ -1,0 +1,239 @@
+{
+  "id": "punjab-police-constable",
+  "category": "police-defence",
+  "name": {
+    "en": "Punjab Police Constable (District & Armed Cadre) 2026",
+    "hi": "पंजाब पुलिस कांस्टेबल (जिला एवं सशस्त्र संवर्ग) 2026"
+  },
+  "short_name": {
+    "en": "Punjab Police Constable",
+    "hi": "पंजाब पुलिस कांस्टेबल"
+  },
+  "conducting_body": {
+    "en": "Punjab Police",
+    "hi": "पंजाब पुलिस"
+  },
+  "description": {
+    "en": "Direct recruitment for 3,298 tentative posts of Police Constable (excluding sports quota) across District Police Cadre (2,522 posts) and Armed Police Cadre (776 posts) under Advt. No. 01 of 2026. Selection comprises Stage-I Common Computer Based Test (Paper-I merit + Paper-II mandatory qualifying Punjabi language), followed by Stage-II Physical Screening Test (PST) & Physical Measurement Test (PMT) (qualifying) and Stage-III Document Scrutiny. Only timed CBT stages are modeled below.",
+    "hi": "विज्ञापन संख्या 01/2026 के अंतर्गत जिला पुलिस संवर्ग (2,522 पद) और सशस्त्र पुलिस संवर्ग (776 पद) में पुलिस कांस्टेबल के 3,298 संभावित पदों (खेल कोटा छोड़कर) पर सीधी भर्ती। चयन प्रक्रिया में चरण-I कॉमन कंप्यूटर आधारित परीक्षा (पेपर-I मेरिट + पेपर-II अनिवार्य अर्हक पंजाबी भाषा), चरण-II शारीरिक जांच परीक्षण (PST) एवं शारीरिक माप परीक्षण (PMT) (अर्हक) और चरण-III दस्तावेज़ जांच शामिल हैं। नीचे केवल समयबद्ध CBT चरण दर्शाए गए हैं।"
+  },
+  "stages": [
+    {
+      "id": "paper-1",
+      "name": {
+        "en": "Stage-I: Computer Based Test — Paper-I (Merit)",
+        "hi": "चरण-I: कंप्यूटर आधारित परीक्षा — पेपर-I (मेरिट)"
+      },
+      "duration_min": 120,
+      "sectional_timing": false,
+      "sectional_lock": false,
+      "sections": [
+        {
+          "id": "general-awareness",
+          "name": {
+            "en": "General Awareness",
+            "hi": "सामान्य जागरूकता"
+          },
+          "questions": 35,
+          "marks_per_q": 1,
+          "negative": 0
+        },
+        {
+          "id": "quantitative-aptitude",
+          "name": {
+            "en": "Quantitative Aptitude and Numerical Skills",
+            "hi": "मात्रात्मक अभिरुचि एवं संख्यात्मक कौशल"
+          },
+          "questions": 20,
+          "marks_per_q": 1,
+          "negative": 0
+        },
+        {
+          "id": "mental-ability-reasoning",
+          "name": {
+            "en": "Mental Ability & Logical Reasoning",
+            "hi": "मानसिक योग्यता एवं तार्किक तर्कशक्ति"
+          },
+          "questions": 20,
+          "marks_per_q": 1,
+          "negative": 0
+        },
+        {
+          "id": "english-language",
+          "name": {
+            "en": "English Language Skills",
+            "hi": "अंग्रेजी भाषा कौशल"
+          },
+          "questions": 10,
+          "marks_per_q": 1,
+          "negative": 0
+        },
+        {
+          "id": "punjabi-language",
+          "name": {
+            "en": "Punjabi Language Skills",
+            "hi": "पंजाबी भाषा कौशल"
+          },
+          "questions": 10,
+          "marks_per_q": 1,
+          "negative": 0
+        },
+        {
+          "id": "digital-literacy",
+          "name": {
+            "en": "Digital Literacy & Awareness",
+            "hi": "डिजिटल साक्षरता एवं जागरूकता"
+          },
+          "questions": 5,
+          "marks_per_q": 1,
+          "negative": 0
+        }
+      ]
+    },
+    {
+      "id": "paper-2",
+      "name": {
+        "en": "Stage-I: Computer Based Test — Paper-II (Mandatory Qualifying Punjabi)",
+        "hi": "चरण-I: कंप्यूटर आधारित परीक्षा — पेपर-II (अनिवार्य अर्हक पंजाबी)"
+      },
+      "duration_min": 60,
+      "sectional_timing": false,
+      "sectional_lock": false,
+      "sections": [
+        {
+          "id": "punjabi-qualifying",
+          "name": {
+            "en": "Mandatory Qualifying Paper of Punjabi Language (Matriculation Standard, 50% qualifying)",
+            "hi": "पंजाबी भाषा का अनिवार्य अर्हक प्रश्नपत्र (मैट्रिक स्तर, 50% अर्हक अंक)"
+          },
+          "questions": 50,
+          "marks_per_q": 1,
+          "negative": 0
+        }
+      ]
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "en": "18–28 years as on 01.01.2026. Upper age relaxation: up to 5 years (max 33 years) for SC/BC residents of Punjab and regular Punjab/State/Central Govt. employees; Ex-Servicemen (residents of Punjab) may deduct Armed Forces service period plus 3 years beyond the prescribed upper age limit.",
+      "hi": "01.01.2026 को 18–28 वर्ष। ऊपरी आयु सीमा में छूट: पंजाब के अनुसूचित जाति/पिछड़ा वर्ग के निवासियों तथा नियमित पंजाब/राज्य/केंद्र सरकारी कर्मचारियों को 5 वर्ष तक (अधिकतम 33 वर्ष); पंजाब के भूतपूर्व सैनिकों को सशस्त्र बल सेवा अवधि घटाने के बाद निर्धारित अधिकतम आयु सीमा से 3 वर्ष अतिरिक्त छूट।"
+    },
+    "qualification": {
+      "en": "10+2 or equivalent from a recognized Education Board/University (Matriculation for Ex-Servicemen), attained on or before 01.01.2026. Mandatory: Matriculation with Punjabi as a compulsory or elective subject (or equivalent exam specified by Punjab Govt.) on or before 01.01.2026 (2-year post-appointment window for eligible wards of Defence Service Personnel). Minimum height: 170.2 cm (5'7\") Male, 157.5 cm (5'2\") Female; qualifying PST (race, long jump, high jump) & PMT follow CBT.",
+      "hi": "मान्यता प्राप्त शिक्षा बोर्ड/विश्वविद्यालय से 10+2 या समकक्ष (भूतपूर्व सैनिकों के लिए मैट्रिक), 01.01.2026 को या उससे पहले उत्तीर्ण। अनिवार्य योग्यता: 01.01.2026 को या उससे पहले अनिवार्य/वैकल्पिक विषय के रूप में पंजाबी के साथ मैट्रिक (या पंजाब सरकार द्वारा निर्दिष्ट समकक्ष परीक्षा) उत्तीर्ण (रक्षा सेवा कर्मियों के पात्र आश्रितों को नियुक्ति के बाद 2 वर्ष की अवधि)। न्यूनतम ऊंचाई: पुरुष 170.2 सेमी (5'7\"), महिला 157.5 सेमी (5'2\"); CBT के बाद अर्हक PST (दौड़, लंबी कूद, ऊंची कूद) एवं PMT आयोजित होंगे।"
+    },
+    "fee": {
+      "en": "General: Rs. 1,200 (Application Rs. 550 + Exam Rs. 650); SC/ST of all States & BC of Punjab State only: Rs. 700 (Application Rs. 550 + Exam Rs. 150); EWS: Rs. 700 (Application Rs. 550 + Exam Rs. 150); Ex-Servicemen (Punjab only)/Lineal Descendants of ESM: Rs. 500 (Application Rs. 500 + Exam Rs. 0). Online payment only; non-refundable.",
+      "hi": "सामान्य: ₹1,200 (आवेदन ₹550 + परीक्षा ₹650); सभी राज्यों के अनुसूचित जाति/जनजाति एवं केवल पंजाब राज्य के पिछड़ा वर्ग: ₹700 (आवेदन ₹550 + परीक्षा ₹150); ईडब्ल्यूएस: ₹700 (आवेदन ₹550 + परीक्षा ₹150); भूतपूर्व सैनिक (केवल पंजाब)/ईएसएम के वंशज: ₹500 (आवेदन ₹500 + परीक्षा ₹0)। केवल ऑनलाइन भुगतान; शुल्क अप्रतिदेय।"
+    },
+    "vacancies": {
+      "en": "3,298 tentative posts (excluding sports quota): District Police Cadre: 2,522 (825 reserved for women); Armed Police Cadre: 776 (259 reserved for women).",
+      "hi": "3,298 संभावित पद (खेल कोटा छोड़कर): जिला पुलिस संवर्ग: 2,522 (महिलाओं के लिए 825 आरक्षित); सशस्त्र पुलिस संवर्ग: 776 (महिलाओं के लिए 259 आरक्षित)।"
+    },
+    "nationality": {
+      "en": "Citizen of India (must not have obtained citizenship, permanent residency, or green card of any other country).",
+      "hi": "भारत का नागरिक (किसी अन्य देश की नागरिकता, स्थायी निवास या ग्रीन कार्ड प्राप्त न किया हो)।"
+    },
+    "source": "Punjab Police Advertisement No. 01 of 2026 (Pages 2–6, 15)",
+    "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+    "last_verified": "2026-12-18"
+  },
+  "important_links": [
+    {
+      "id": "official-notification",
+      "label": {
+        "en": "Official Recruitment Advertisement (Advt. No. 01 of 2026, PDF)",
+        "hi": "आधिकारिक भर्ती विज्ञापन (विज्ञापन सं. 01/2026, पीडीएफ)"
+      },
+      "url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "kind": "notification",
+      "source": "Punjab Police Advertisement No. 01 of 2026",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "recruitment-portal",
+      "label": {
+        "en": "Punjab Police Recruitment Portal 2026 (Apply Online & Updates)",
+        "hi": "पंजाब पुलिस भर्ती पोर्टल 2026 (ऑनलाइन आवेदन एवं अपडेट)"
+      },
+      "url": "https://iur.ls/punjabpolicerecruitment2026",
+      "kind": "apply",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Page 1)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "official-website",
+      "label": {
+        "en": "Punjab Police Official Website",
+        "hi": "पंजाब पुलिस आधिकारिक वेबसाइट"
+      },
+      "url": "https://www.punjabpolice.gov.in/",
+      "kind": "official-site",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Page 1)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    }
+  ],
+  "important_dates": [
+    {
+      "id": "notification-published",
+      "label": {
+        "en": "Date of Publication of Advertisement (Advt. No. 01 of 2026)",
+        "hi": "विज्ञापन प्रकाशन तिथि (विज्ञापन सं. 01/2026)"
+      },
+      "date": "2026-03-06",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Page 1)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "application-start",
+      "label": {
+        "en": "Opening Date for Online Application (from 19:00 hrs)",
+        "hi": "ऑनलाइन आवेदन प्रारंभ तिथि (19:00 बजे से)"
+      },
+      "date": "2026-03-10",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Page 1)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "application-end",
+      "label": {
+        "en": "Closing Date for Online Application (till 23:55 hrs)",
+        "hi": "ऑनलाइन आवेदन अंतिम तिथि (23:55 बजे तक)"
+      },
+      "date": "2026-03-30",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Pages 1, 17)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "cbt-exam-date",
+      "label": {
+        "en": "Stage-I Computer Based Test (CBT) Date",
+        "hi": "चरण-I कंप्यूटर आधारित परीक्षा (CBT) तिथि"
+      },
+      "date": "TODO-CONTENT: Not specified in Advt. No. 01 of 2026; check Admit Card / portal https://iur.ls/punjabpolicerecruitment2026",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Page 8, Para 7 Note 1)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "pst-pmt-date",
+      "label": {
+        "en": "Stage-II Physical Screening & Measurement Test (PST/PMT) Schedule",
+        "hi": "चरण-II शारीरिक जांच एवं माप परीक्षण (PST/PMT) अनुसूची"
+      },
+      "date": "TODO-CONTENT: Not specified in Advt. No. 01 of 2026; schedule to be uploaded on https://iur.ls/punjabpolicerecruitment2026",
+      "source": "Punjab Police Advertisement No. 01 of 2026 (Page 10, Para 8.1)",
+      "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+      "last_verified": "2026-12-18"
+    }
+  ],
+  "status": "published",
+  "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+  "last_verified": "2026-12-18"
+}

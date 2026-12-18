@@ -1,0 +1,458 @@
+{
+  "exam_id": "punjab-police-constable",
+  "exam_ids": ["punjab-police-constable"],
+  "subjects": [
+    {
+      "id": "pp-general-awareness",
+      "name": {
+        "en": "Paper-I Section 1: General Awareness (35 Questions)",
+        "hi": "पेपर-I अनुभाग 1: सामान्य जागरूकता (35 प्रश्न)"
+      },
+      "exam_ids": ["punjab-police-constable"],
+      "weightage": 35,
+      "chapters": [
+        {
+          "id": "pp-ga-chapter",
+          "name": {
+            "en": "General Awareness Syllabus",
+            "hi": "सामान्य जागरूकता पाठ्यक्रम"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "weightage": 35,
+          "topics": [
+            {
+              "id": "pp-ga-constitution",
+              "name": {
+                "en": "Constitution and its features, Central and State Legislature, Executive, Judicial Institutions & Local Government Institutions",
+                "hi": "संविधान और उसकी विशेषताएं, केंद्रीय एवं राज्य विधायिका, कार्यपालिका, न्यायिक संस्थाएं तथा स्थानीय स्वशासन संस्थाएं"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-ga-punjab-history-geo-culture-economy",
+              "name": {
+                "en": "History, Geography, Culture and Economy of Punjab",
+                "hi": "पंजाब का इतिहास, भूगोल, संस्कृति और अर्थव्यवस्था"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-ga-health-nutrition",
+              "name": {
+                "en": "Health and Nutrition",
+                "hi": "स्वास्थ्य और पोषण"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-ga-current-affairs",
+              "name": {
+                "en": "Current Affairs",
+                "hi": "समसामयिकी (करेंट अफेयर्स)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-quantitative-aptitude",
+      "name": {
+        "en": "Paper-I Section 2: Quantitative Aptitude and Numerical Skills (20 Questions)",
+        "hi": "पेपर-I अनुभाग 2: मात्रात्मक अभिरुचि एवं संख्यात्मक कौशल (20 प्रश्न)"
+      },
+      "exam_ids": ["punjab-police-constable"],
+      "weightage": 20,
+      "chapters": [
+        {
+          "id": "pp-qa-chapter",
+          "name": {
+            "en": "Quantitative Aptitude and Numerical Skills Syllabus",
+            "hi": "मात्रात्मक अभिरुचि एवं संख्यात्मक कौशल पाठ्यक्रम"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "weightage": 20,
+          "topics": [
+            {
+              "id": "pp-qa-simplification",
+              "name": {
+                "en": "Simplification",
+                "hi": "सरलीकरण"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-average",
+              "name": {
+                "en": "Average",
+                "hi": "औसत"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-decimal-fractions",
+              "name": {
+                "en": "Decimal and Fractions",
+                "hi": "दशमलव और भिन्न"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-ratio-proportion",
+              "name": {
+                "en": "Ratio and Proportion",
+                "hi": "अनुपात और समानुपात"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-percentages",
+              "name": {
+                "en": "Percentages",
+                "hi": "प्रतिशत"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-profit-loss",
+              "name": {
+                "en": "Profit and Loss",
+                "hi": "लाभ और हानि"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-simple-interest",
+              "name": {
+                "en": "Simple Interest",
+                "hi": "साधारण ब्याज"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-qa-time-work",
+              "name": {
+                "en": "Time and Work",
+                "hi": "समय और कार्य"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-mental-ability-reasoning",
+      "name": {
+        "en": "Paper-I Section 3: Mental Ability & Logical Reasoning (20 Questions)",
+        "hi": "पेपर-I अनुभाग 3: मानसिक योग्यता एवं तार्किक तर्कशक्ति (20 प्रश्न)"
+      },
+      "exam_ids": ["punjab-police-constable"],
+      "weightage": 20,
+      "chapters": [
+        {
+          "id": "pp-lr-chapter",
+          "name": {
+            "en": "Mental Ability & Logical Reasoning Syllabus",
+            "hi": "मानसिक योग्यता एवं तार्किक तर्कशक्ति पाठ्यक्रम"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "weightage": 20,
+          "topics": [
+            {
+              "id": "pp-lr-number-letter-series",
+              "name": {
+                "en": "Number and Letter Series",
+                "hi": "संख्या एवं अक्षर श्रृंखला"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-lr-sequencing",
+              "name": {
+                "en": "Sequencing",
+                "hi": "अनुक्रमण (सीक्वेंसिंग)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-lr-statements-conclusions",
+              "name": {
+                "en": "Statements and Conclusions",
+                "hi": "कथन और निष्कर्ष"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-lr-pattern-completion",
+              "name": {
+                "en": "Pattern Completion",
+                "hi": "पैटर्न पूर्ण करना"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-lr-order-ranking",
+              "name": {
+                "en": "Order and Ranking",
+                "hi": "क्रम और रैंकिंग"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-lr-direction-distances",
+              "name": {
+                "en": "Direction and Distances",
+                "hi": "दिशा और दूरी"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-lr-relationship-problems",
+              "name": {
+                "en": "Relationship Problems",
+                "hi": "रक्त संबंध प्रश्न"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-language-skills",
+      "name": {
+        "en": "Paper-I Section 4: Language Skills — English & Punjabi (20 Questions)",
+        "hi": "पेपर-I अनुभाग 4: भाषा कौशल — अंग्रेजी एवं पंजाबी (20 प्रश्न)"
+      },
+      "exam_ids": ["punjab-police-constable"],
+      "weightage": 20,
+      "chapters": [
+        {
+          "id": "pp-en-chapter",
+          "name": {
+            "en": "English Language Skills (10 Questions)",
+            "hi": "अंग्रेजी भाषा कौशल (10 प्रश्न)"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "weightage": 10,
+          "topics": [
+            {
+              "id": "pp-en-reading-comprehension",
+              "name": {
+                "en": "Reading Comprehension",
+                "hi": "अपठित गद्यांश (रीडिंग कॉम्प्रिहेंशन)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-en-punjabi-to-english",
+              "name": {
+                "en": "Punjabi to English Translation",
+                "hi": "पंजाबी से अंग्रेजी अनुवाद"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-en-sentence-rearrangement",
+              "name": {
+                "en": "Sentence rearrangement and correction",
+                "hi": "वाक्य पुनर्व्यवस्था और सुधार"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-en-error-spotting",
+              "name": {
+                "en": "Error Spotting",
+                "hi": "त्रुटि पहचान (एरर स्पॉटिंग)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-en-fill-in-blanks",
+              "name": {
+                "en": "Fill in the Blanks",
+                "hi": "रिक्त स्थान पूर्ति"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-en-spelling-correction",
+              "name": {
+                "en": "Spelling Correction",
+                "hi": "वर्तनी सुधार"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-en-vocabulary",
+              "name": {
+                "en": "Vocabulary (Synonym, Antonym, one word substitution)",
+                "hi": "शब्दावली (पर्यायवाची, विलोम, वाक्यांश के लिए एक शब्द)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        },
+        {
+          "id": "pp-pb-chapter",
+          "name": {
+            "en": "Punjabi Language Skills (10 Questions)",
+            "hi": "पंजाबी भाषा कौशल (10 प्रश्न)"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "weightage": 10,
+          "topics": [
+            {
+              "id": "pp-pb-shudh-ashudh",
+              "name": {
+                "en": "ਸ਼ੁੱਧ/ਅਸ਼ੁੱਧ (Correct/Incorrect Spelling & Usage)",
+                "hi": "ਸ਼ੁੱਧ/ਅਸ਼ੁੱਧ (शुद्ध/अशुद्ध वर्तनी एवं प्रयोग)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-pb-synonyms-antonyms",
+              "name": {
+                "en": "ਸਮਾਨਾਰਥਕ/ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms / Antonyms)",
+                "hi": "ਸਮਾਨਾਰਥਕ/ਵਿਰੋਧੀ ਸ਼ਬਦ (समानार्थी / विलोम शब्द)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-pb-akhan-muhavre",
+              "name": {
+                "en": "ਪੰਜਾਬੀ ਅਖਾਣ ਅਤੇ ਮੁਹਾਵਰੇ (Punjabi Proverbs and Idioms)",
+                "hi": "ਪੰਜਾਬੀ ਅਖਾਣ ਅਤੇ ਮੁਹਾਵਰੇ (पंजाबी कहावतें एवं मुहावरे)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-pb-english-to-punjabi",
+              "name": {
+                "en": "ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (English to Punjabi Translation)",
+                "hi": "ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (अंग्रेजी से पंजाबी अनुवाद)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-pb-one-word-substitution",
+              "name": {
+                "en": "ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਤੇ ਇਕ ਸ਼ਬਦ (One-word Substitution)",
+                "hi": "ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਤੇ ਇਕ ਸ਼ਬਦ (अनेक शब्दों के लिए एक शब्द)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-pb-unseen-passage",
+              "name": {
+                "en": "ਅਣਡਿੱਠਾ ਪੈਰਾ (Unseen Passage)",
+                "hi": "ਅਣਡਿੱਠਾ ਪੈਰਾ (अपठित गद्यांश)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-digital-literacy",
+      "name": {
+        "en": "Paper-I Section 5: Digital Literacy & Awareness (5 Questions)",
+        "hi": "पेपर-I अनुभाग 5: डिजिटल साक्षरता एवं जागरूकता (5 प्रश्न)"
+      },
+      "exam_ids": ["punjab-police-constable"],
+      "weightage": 5,
+      "chapters": [
+        {
+          "id": "pp-dl-chapter",
+          "name": {
+            "en": "Digital Literacy & Awareness Syllabus",
+            "hi": "डिजिटल साक्षरता एवं जागरूकता पाठ्यक्रम"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "weightage": 5,
+          "topics": [
+            {
+              "id": "pp-dl-fundamentals-of-computers",
+              "name": {
+                "en": "Fundamentals of Computers",
+                "hi": "कंप्यूटर के मूल सिद्धांत"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-dl-ms-office",
+              "name": {
+                "en": "MS Office (Word, PowerPoint)",
+                "hi": "एमएस ऑफिस (वर्ड, पावरपॉइंट)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-dl-internet-web-search",
+              "name": {
+                "en": "Internet, Worldwide web and Web search engines",
+                "hi": "इंटरनेट, वर्ल्ड वाइड वेब और वेब सर्च इंजन"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-dl-email-communication",
+              "name": {
+                "en": "Email Communication",
+                "hi": "ईमेल संचार"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            },
+            {
+              "id": "pp-dl-mobile-phones",
+              "name": {
+                "en": "Mobile Phones (basic conceptual knowledge)",
+                "hi": "मोबाइल फोन (बुनियादी वैचारिक ज्ञान)"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-paper-2-punjabi-qualifying",
+      "name": {
+        "en": "Paper-II: Mandatory Qualifying Paper of Punjabi Language (50 Questions)",
+        "hi": "पेपर-II: पंजाबी भाषा का अनिवार्य अर्हक प्रश्नपत्र (50 प्रश्न)"
+      },
+      "exam_ids": ["punjab-police-constable"],
+      "chapters": [
+        {
+          "id": "pp-p2-chapter",
+          "name": {
+            "en": "Qualifying Punjabi Language (Matriculation Standard)",
+            "hi": "अर्हक पंजाबी भाषा (मैट्रिक स्तर)"
+          },
+          "exam_ids": ["punjab-police-constable"],
+          "topics": [
+            {
+              "id": "pp-p2-punjabi-qualifying",
+              "name": {
+                "en": "Mandatory Qualifying paper of Punjabi Language (equivalent to Matriculation standard)",
+                "hi": "पंजाबी भाषा का अनिवार्य अर्हक प्रश्नपत्र (मैट्रिक स्तर के समकक्ष)"
+              },
+              "description": {
+                "en": "50 MCQs, 1 mark each, 60 minutes, no negative marking. Minimum 50% marks required after normalization to qualify; marks are not counted for final merit. Detailed topic breakdown beyond Matriculation standard is not enumerated in Advt. No. 01 of 2026.",
+                "hi": "50 बहुविकल्पीय प्रश्न, प्रत्येक 1 अंक, 60 मिनट, कोई नकारात्मक अंकन नहीं। अर्हता हेतु सामान्यीकरण के बाद न्यूनतम 50% अंक आवश्यक; अंक अंतिम मेरिट में नहीं जोड़े जाते। विज्ञापन सं. 01/2026 में मैट्रिक स्तर के अतिरिक्त विस्तृत उप-विषय सूचीबद्ध नहीं हैं।"
+              },
+              "exam_ids": ["punjab-police-constable"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_url": "https://punjabpolice.gov.in/media/documents/Advertisement_No._1_of_2026.pdf",
+  "last_verified": "2026-12-18",
+  "status": "published"
+}

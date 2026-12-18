@@ -151,7 +151,7 @@
     - `OPEN-01` resolved with official source URLs recorded in `docs/DECISIONS.md`.
     - Phase 1 issues (`P1-01`..`P1-05`) assigned across `A1`, `A5`, `A3`, `A2`, `A7` with explicit acceptance criteria.
 
-- [ ] **P1-02 (A5 — Content Pipeline): Official `exam.json` and `syllabus.json` for 2 launch exams**
+- [x] **P1-02 (A5 — Content Pipeline): Official `exam.json` and `syllabus.json` for 2 launch exams**
   - **Branch:** `feat/phase1-launch-exams-content`
   - **Scope / Owned paths:** `content/`, `scripts/`
   - **Deliverables:**
