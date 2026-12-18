@@ -1,0 +1,56 @@
+# Supabase local CLI configuration for Pariksha Prep
+# Docs: https://supabase.com/docs/guides/cli/config
+
+project_id = "pariksha-prep"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[auth]
+enabled = true
+# Base path for local Astro dev server (matches astro.config base: '/pariksha-prep')
+site_url = "http://localhost:4321/pariksha-prep"
+additional_redirect_urls = [
+  "http://localhost:4321/pariksha-prep/**",
+  "https://satwinder777.github.io/pariksha-prep/**",
+]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+# Email magic link / OTP enabled for v1
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = true
+
+[auth.sms]
+# Phone OTP explicitly excluded in v1 (free-tier first; avoids SMS costs)
+enable_signup = false
+enable_confirmations = false
+
+[auth.external.google]
+# Google OAuth enabled for v1; set credentials via environment variables only
+enabled = true
+client_id = "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_SECRET)"
+skip_nonce_check = false

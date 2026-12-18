@@ -82,7 +82,7 @@
     - `npm run content:validate` exits 0 on the valid sample content.
     - `npm run content:validate` exits non-zero with clear field-level errors on broken samples (missing `hi` translation, unknown `topic_id`, invalid answer option ID, duplicate ID, `draft` status in prod mode).
 
-- [ ] **P0-05 (A4 — Backend/Data): Supabase setup docs & initial `profiles` migration with RLS**
+- [x] **P0-05 (A4 — Backend/Data): Supabase setup docs & initial `profiles` migration with RLS**
   - **Branch:** `feat/phase0-supabase-rls`
   - **Scope / Owned paths:** `supabase/`
   - **Deliverables:**
