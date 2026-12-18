@@ -71,7 +71,7 @@
     - Light/dark toggle switches theme and persists across page reload.
     - Interactive controls meet >= 44 px tap target guideline.
 
-- [ ] **P0-04 (A5 — Content Pipeline): Zod schemas, validator CLI & sample content**
+- [x] **P0-04 (A5 — Content Pipeline): Zod schemas, validator CLI & sample content**
   - **Branch:** `feat/phase0-content-pipeline`
   - **Scope / Owned paths:** `scripts/`, `content/`
   - **Deliverables:**

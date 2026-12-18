@@ -1,0 +1,104 @@
+[
+  {
+    "id": "q-sample-0003",
+    "exam_ids": ["sample-exam"],
+    "topic_id": "sample-topic-two",
+    "type": "single",
+    "difficulty": "easy",
+    "expected_time_sec": 30,
+    "text": {
+      "en": "Synthetic sample: Find the next number in the sequence $2, 4, 6, 8, \\dots$",
+      "hi": "सिंथेटिक नमूना: अनुक्रम $2, 4, 6, 8, \\dots$ में अगली संख्या ज्ञात कीजिए।"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "9",
+          "hi": "9"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "11",
+          "hi": "11"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "10",
+          "hi": "10"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "12",
+          "hi": "12"
+        }
+      }
+    ],
+    "answer": ["c"],
+    "explanation": {
+      "en": "Each term increases by $2$, so $8 + 2 = 10$.",
+      "hi": "प्रत्येक पद में $2$ की वृद्धि होती है, अतः $8 + 2 = 10$ होगा।"
+    },
+    "source": "original",
+    "status": "published",
+    "author": "pariksha-team",
+    "reviewer": "pariksha-reviewer"
+  },
+  {
+    "id": "q-sample-0004",
+    "exam_ids": ["sample-exam"],
+    "topic_id": "sample-topic-two",
+    "type": "multi",
+    "difficulty": "medium",
+    "expected_time_sec": 45,
+    "text": {
+      "en": "Synthetic sample: Which of the following numbers are prime?",
+      "hi": "सिंथेटिक नमूना: निम्नलिखित में से कौन-सी संख्याएँ अभाज्य (prime) हैं?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "2",
+          "hi": "2"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "4",
+          "hi": "4"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "5",
+          "hi": "5"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "9",
+          "hi": "9"
+        }
+      }
+    ],
+    "answer": ["a", "c"],
+    "explanation": {
+      "en": "Both $2$ and $5$ have exactly two positive divisors ($1$ and themselves), whereas $4 = 2^2$ and $9 = 3^2$ are composite.",
+      "hi": "$2$ और $5$ दोनों के ठीक दो धनात्मक भाजक ($1$ और स्वयं) हैं, जबकि $4 = 2^2$ तथा $9 = 3^2$ भाज्य संख्याएँ हैं।"
+    },
+    "source": "original",
+    "status": "published",
+    "author": "pariksha-team",
+    "reviewer": "pariksha-reviewer"
+  }
+]
