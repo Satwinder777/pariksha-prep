@@ -1,0 +1,178 @@
+---
+import BaseLayout from '@/components/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ExamHub from '@/components/ExamHub';
+import { getCategoryMeta, getExamWithSyllabus, getPublishedExams } from '@/lib/content';
+import { t } from '@/lib/i18n';
+import type { Exam } from '@/types/exam';
+import type { Syllabus } from '@/types/syllabus';
+
+export function getStaticPaths() {
+  const exams = getPublishedExams();
+  return exams.map((exam) => {
+    const bundle = getExamWithSyllabus(exam.id);
+    return {
+      params: { examId: exam.id },
+      props: {
+        exam: bundle?.exam ?? exam,
+        syllabus: bundle?.syllabus ?? null,
+      },
+    };
+  });
+}
+
+interface Props {
+  exam: Exam;
+  syllabus: Syllabus | null;
+}
+
+const { exam, syllabus } = Astro.props;
+const categoryMeta = getCategoryMeta(exam.category);
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const categoryPath = `${base}categories/${exam.category}/`;
+const canonicalPath = `${base}exams/${exam.id}/`;
+const siteOrigin = Astro.site
+  ? Astro.site.toString().replace(/\/$/, '')
+  : 'https://satwinder777.github.io';
+
+const catNameEn = t('en', `categories.items.${categoryMeta.i18nKey}.name`);
+const catNameHi = t('hi', `categories.items.${categoryMeta.i18nKey}.name`);
+
+const shortEn = exam.short_name?.en ?? exam.name.en;
+const shortHi = exam.short_name?.hi ?? exam.name.hi;
+
+const titleEn = `${exam.name.en} — ${t('en', 'brand')}`;
+const titleHi = `${exam.name.hi} — ${t('hi', 'brand')}`;
+const descriptionEn =
+  exam.description?.en ?? `${exam.name.en} exam hub, syllabus, and official dates.`;
+const descriptionHi =
+  exam.description?.hi ?? `${exam.name.hi} परीक्षा हब, पाठ्यक्रम और आधिकारिक तिथियाँ।`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: t('en', 'nav.home'),
+        item: `${siteOrigin}${base}`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: catNameEn,
+        item: `${siteOrigin}${categoryPath}`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: shortEn,
+        item: `${siteOrigin}${canonicalPath}`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: titleEn,
+    description: descriptionEn,
+    url: `${siteOrigin}${canonicalPath}`,
+    dateModified: exam.last_verified,
+  },
+];
+---
+
+<BaseLayout
+  titleEn={titleEn}
+  titleHi={titleHi}
+  descriptionEn={descriptionEn}
+  descriptionHi={descriptionHi}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs
+    items={[
+      {
+        labelEn: t('en', 'nav.home'),
+        labelHi: t('hi', 'nav.home'),
+        href: base,
+        i18nKey: 'nav.home',
+      },
+      {
+        labelEn: catNameEn,
+        labelHi: catNameHi,
+        href: categoryPath,
+        i18nKey: `categories.items.${categoryMeta.i18nKey}.name`,
+      },
+      { labelEn: shortEn, labelHi: shortHi },
+    ]}
+  />
+
+  <section class="border-b border-slate-200 bg-white py-6 sm:py-10 dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-wrap items-center gap-2.5">
+        <span
+          class={`inline-flex items-center rounded-md px-2.5 py-1 text-xs font-semibold ${categoryMeta.accentClass}`}
+          data-i18n={`categories.items.${categoryMeta.i18nKey}.name`}
+        >
+          {catNameEn}
+        </span>
+
+        {exam.last_verified && (
+          <span class="inline-flex items-center gap-1 rounded-md border border-emerald-300 bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200">
+            <span data-i18n="citations.lastVerified">{t('en', 'citations.lastVerified')}</span>:{' '}
+            <strong>{exam.last_verified}</strong>
+          </span>
+        )}
+      </div>
+
+      <h1
+        class="mt-3 text-2xl font-extrabold tracking-tight break-words text-slate-900 sm:text-3xl lg:text-4xl dark:text-slate-50"
+        data-bilingual-en={exam.name.en}
+        data-bilingual-hi={exam.name.hi}
+      >
+        {exam.name.en}
+      </h1>
+
+      <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-700 dark:text-slate-300">
+        {exam.conducting_body && (
+          <p class="font-medium">
+            <span data-i18n="launchExams.conductingBodyLabel">
+              {t('en', 'launchExams.conductingBodyLabel')}
+            </span>
+            :{' '}
+            <span
+              class="font-semibold text-slate-900 dark:text-slate-100"
+              data-bilingual-en={exam.conducting_body.en}
+              data-bilingual-hi={exam.conducting_body.hi}
+            >
+              {exam.conducting_body.en}
+            </span>
+          </p>
+        )}
+
+        {exam.source_url && (
+          <a
+            href={exam.source_url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-[44px] items-center font-semibold text-blue-700 hover:underline dark:text-blue-300"
+          >
+            <span data-i18n="citations.officialSource">{t('en', 'citations.officialSource')}</span>
+            <span aria-hidden="true">&nbsp;↗</span>
+          </a>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-6 sm:py-10">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <ExamHub client:load exam={exam} syllabus={syllabus} />
+    </div>
+  </section>
+</BaseLayout>

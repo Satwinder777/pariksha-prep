@@ -1,4 +1,4 @@
-import type { LanguageCode } from '@/types/common';
+import type { BilingualText, LanguageCode } from '@/types/common';
 import en from '@/i18n/en.json';
 import hi from '@/i18n/hi.json';
 
@@ -43,6 +43,30 @@ export function t(lang: LanguageCode, key: string): string {
     return localized;
   }
   return lookupPath(dictionaries.en, key) ?? key;
+}
+
+/**
+ * Replaces `{placeholder}` tokens in a localized template string.
+ */
+export function formatMessage(template: string, vars: Record<string, string | number>): string {
+  return template.replace(/\{(\w+)\}/g, (_match, name: string) =>
+    vars[name] !== undefined ? String(vars[name]) : `{${name}}`,
+  );
+}
+
+/**
+ * Selects the localized string from a `BilingualText` object, falling back to the alternate language.
+ */
+export function pickBilingual(
+  text: Partial<BilingualText> | undefined,
+  lang: LanguageCode,
+): string {
+  if (!text) {
+    return '';
+  }
+  const preferred = lang === 'hi' ? text.hi : text.en;
+  const fallback = lang === 'hi' ? text.en : text.hi;
+  return preferred ?? fallback ?? '';
 }
 
 export function getSavedLanguage(): LanguageCode {
@@ -90,16 +114,48 @@ export function applyLanguageToDom(lang: LanguageCode): void {
     }
   });
 
-  const titleKey = root.dataset.titleKey;
-  if (titleKey) {
-    document.title = t(lang, titleKey);
+  const bilingualNodes = document.querySelectorAll<HTMLElement>(
+    '[data-bilingual-en], [data-bilingual-hi]',
+  );
+  bilingualNodes.forEach((el) => {
+    const value =
+      lang === 'hi'
+        ? (el.dataset.bilingualHi ?? el.dataset.bilingualEn)
+        : (el.dataset.bilingualEn ?? el.dataset.bilingualHi);
+    if (value !== undefined) {
+      el.textContent = value;
+    }
+  });
+
+  const bilingualAriaNodes = document.querySelectorAll<HTMLElement>(
+    '[data-bilingual-aria-en], [data-bilingual-aria-hi]',
+  );
+  bilingualAriaNodes.forEach((el) => {
+    const value =
+      lang === 'hi'
+        ? (el.dataset.bilingualAriaHi ?? el.dataset.bilingualAriaEn)
+        : (el.dataset.bilingualAriaEn ?? el.dataset.bilingualAriaHi);
+    if (value !== undefined) {
+      el.setAttribute('aria-label', value);
+    }
+  });
+
+  const titleFromBilingual = lang === 'hi' ? root.dataset.titleHi : root.dataset.titleEn;
+  const titleFallback = lang === 'hi' ? root.dataset.titleEn : root.dataset.titleHi;
+  if (titleFromBilingual || titleFallback) {
+    document.title = titleFromBilingual ?? titleFallback ?? document.title;
+  } else if (root.dataset.titleKey) {
+    document.title = t(lang, root.dataset.titleKey);
   }
 
-  const descKey = root.dataset.descKey;
-  if (descKey) {
-    const metaDesc = document.querySelector<HTMLMetaElement>('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.content = t(lang, descKey);
+  const descFromBilingual = lang === 'hi' ? root.dataset.descHi : root.dataset.descEn;
+  const descFallback = lang === 'hi' ? root.dataset.descEn : root.dataset.descHi;
+  const metaDesc = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+  if (metaDesc) {
+    if (descFromBilingual || descFallback) {
+      metaDesc.content = descFromBilingual ?? descFallback ?? metaDesc.content;
+    } else if (root.dataset.descKey) {
+      metaDesc.content = t(lang, root.dataset.descKey);
     }
   }
 }

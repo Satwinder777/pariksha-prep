@@ -4,7 +4,10 @@
   "skipToContent": "Skip to main content",
   "nav": {
     "home": "Home",
-    "phaseBadge": "Phase 0 Foundation"
+    "categories": "Categories",
+    "mainNavAria": "Primary navigation",
+    "breadcrumbAria": "Breadcrumb",
+    "phaseBadge": "Phase 1 Live"
   },
   "controls": {
     "languageLabel": "Switch language",
@@ -21,13 +24,23 @@
     "subtitle": "Follow a structured path from exam discovery to revision without juggling scattered websites or locked content.",
     "journeyLabel": "Complete Preparation Journey",
     "journey": "Discover → Syllabus → Learn → Practice → Mock Test → Analyse → Revise → Apply",
-    "phaseNoticeTitle": "Phase 0 Skeleton Active",
-    "phaseNoticeBody": "This foundation build establishes the bilingual UI, theme system, and static architecture. Exam hubs, syllabi, notes, and mock tests will be added starting in Phase 1 from verified official notifications."
+    "phaseNoticeTitle": "Phase 1: Verified Exam Hubs & Interactive Syllabi Live",
+    "phaseNoticeBody": "Explore verified official exam details, patterns, eligibility, and trackable syllabus checklists. Bilingual notes, topic practice, and CBT mock tests arrive in Phases 2–3."
   },
   "categories": {
     "heading": "Launch Exam Categories",
-    "subheading": "All six launch categories are supported by configuration. Exam hubs and verified syllabi arrive in Phase 1.",
-    "statusComing": "Coming in Phase 1",
+    "subheading": "Browse all six preparation categories. Verified launch exams are live in Police / Defence, with additional categories added as official content is verified.",
+    "statusComing": "Coming soon",
+    "exploreCategory": "Browse category",
+    "examCountZero": "0 verified exams · Coming soon",
+    "examCountSingular": "{count} verified exam",
+    "examCountPlural": "{count} verified exams",
+    "emptyTitle": "No Verified Exams Published Yet",
+    "emptyBody": "We never publish placeholder or unverified exam data. Official notifications and syllabi for this category will be added once verified.",
+    "backToHome": "Back to Home",
+    "viewLaunchExams": "Explore Police / Defence Exams",
+    "metaTitleSuffix": "Exams — Pariksha Prep",
+    "metaDescriptionPrefix": "Verified exam hubs, official syllabi, exam patterns, and important dates for",
     "items": {
       "bank": {
         "name": "Bank",
@@ -55,6 +68,123 @@
       }
     }
   },
+  "launchExams": {
+    "heading": "Verified Launch Exams",
+    "subheading": "Official exam configurations, selection patterns, and interactive bilingual syllabi verified directly from official recruitment notifications.",
+    "openHub": "Open Exam Hub",
+    "stagesLabel": "Stages",
+    "questionsLabel": "Questions",
+    "marksLabel": "Total Marks",
+    "durationLabel": "Written Duration",
+    "vacanciesLabel": "Vacancies",
+    "conductingBodyLabel": "Conducting Body"
+  },
+  "examHub": {
+    "tabsAria": "Exam Hub sections",
+    "tabs": {
+      "overview": "Overview",
+      "syllabus": "Syllabus",
+      "notes": "Notes",
+      "practice": "Practice",
+      "mockTests": "Mock Tests",
+      "pyps": "PYPs",
+      "updates": "Updates"
+    },
+    "overview": {
+      "descriptionHeading": "Exam Overview",
+      "eligibilityHeading": "Eligibility & Vacancies",
+      "ageLabel": "Age Limit & Relaxation",
+      "qualificationLabel": "Educational & Physical Qualification",
+      "feeLabel": "Application Fee",
+      "vacanciesLabel": "Vacancies",
+      "nationalityLabel": "Nationality / Domicile",
+      "patternHeading": "Exam Pattern & Stages",
+      "stageDuration": "Duration",
+      "stageTotalQuestions": "Questions",
+      "stageTotalMarks": "Max Marks",
+      "sectionalTimingYes": "Sectional timing enforced",
+      "sectionalTimingNo": "Combined stage timer",
+      "sectionalLockNote": "Previous sections lock on advance",
+      "table": {
+        "section": "Section / Paper",
+        "questions": "Questions",
+        "marksPerQ": "Marks / Q",
+        "totalMarks": "Total Marks",
+        "negativeMarking": "Negative Marking",
+        "noNegative": "None (0)",
+        "duration": "Duration",
+        "minutes": "min"
+      },
+      "importantDatesHeading": "Important Dates",
+      "noImportantDates": "No official milestone dates have been published for this exam yet.",
+      "todoNoticeTitle": "Pending Official Schedule (TODO-CONTENT)",
+      "todoNoticeHelp": "Date not yet announced in the cited official notification. Verify on the official recruitment portal before applying.",
+      "officialLinksHeading": "Official Links & Notifications",
+      "openExternalLink": "Open Official Link",
+      "externalIndicator": "(opens official site)",
+      "linkKinds": {
+        "notification": "Official Notification",
+        "apply": "Recruitment Portal",
+        "admit-card": "Admit Card",
+        "result": "Result",
+        "syllabus": "Official Syllabus",
+        "official-site": "Official Website",
+        "other": "Official Document"
+      }
+    },
+    "syllabus": {
+      "heading": "Interactive Bilingual Syllabus",
+      "subheading": "Track your topic-by-topic preparation. Progress saves automatically in your browser on this device.",
+      "overallProgress": "Overall Syllabus Progress",
+      "completedLabel": "Completed",
+      "inProgressLabel": "In Progress",
+      "notStartedLabel": "Not Started",
+      "topicsCompleted": "{completed} of {total} topics completed ({percent}%)",
+      "expandAll": "Expand all",
+      "collapseAll": "Collapse all",
+      "expandSubject": "Expand subject",
+      "collapseSubject": "Collapse subject",
+      "expandChapter": "Expand chapter",
+      "collapseChapter": "Collapse chapter",
+      "markCompleted": "Mark completed",
+      "markNotStarted": "Mark not started",
+      "markInProgress": "Mark in progress",
+      "statusCompleted": "Completed",
+      "statusInProgress": "In progress",
+      "statusNotStarted": "Not started",
+      "weightageLabel": "Weightage",
+      "subtopicsLabel": "Subtopics",
+      "localSavedNote": "Saved locally in this browser (cloud sync arrives in Phase 4).",
+      "noSyllabus": "No verified syllabus is available for this exam yet."
+    },
+    "upcoming": {
+      "phase2Badge": "Coming in Phase 2",
+      "phase3Badge": "Coming in Phase 3",
+      "phase5Badge": "Coming in Phase 5",
+      "notesTitle": "Bilingual Topic Notes & Printable PDFs",
+      "notesBody": "Structured Hindi and English study notes with KaTeX math rendering and build-time printable PDFs for each syllabus topic will launch in Phase 2.",
+      "notesCta": "Track Syllabus Topics Now",
+      "practiceTitle": "Topic-Wise MCQ Practice",
+      "practiceBody": "Topic-filtered MCQ practice with Learning mode (instant explanations), Exam mode, bookmarks, and error reporting will launch in Phase 2.",
+      "practiceCta": "Review Syllabus Checklist",
+      "mockTestsTitle": "Full-Length & Sectional CBT Mock Tests",
+      "mockTestsBody": "Real exam-style Computer Based Test simulator with question palette, countdown timer, offline auto-save, and detailed analytics will launch in Phase 3.",
+      "mockTestsPatternNote": "Mock tests will follow the exact official stage & marking configuration shown in the Overview tab.",
+      "mockTestsCta": "View Official Exam Pattern",
+      "pypsTitle": "Verified Previous Year Papers (PYPs)",
+      "pypsBody": "Authentic previous year question papers in interactive CBT and review modes will launch in Phase 3. We never display unverified or fake test counts.",
+      "pypsCta": "Check Official Links",
+      "updatesTitle": "Official Recruitment & Exam Updates",
+      "updatesBody": "Automated, human-moderated job alert and exam schedule updates will launch in Phase 5. Until then, always verify dates and notices directly via the official links below.",
+      "updatesCta": "View Important Dates",
+      "updatesLinksHeading": "Verified Official Portals & Documents"
+    }
+  },
+  "citations": {
+    "lastVerified": "Last verified",
+    "officialSource": "Official source",
+    "verifiedBadge": "Official Source Verified"
+  },
   "principles": {
     "heading": "Built for Real Aspirants",
     "items": {
@@ -64,7 +194,7 @@
       },
       "bilingual": {
         "title": "Hindi & English Native",
-        "body": "Switch languages anytime across the interface and upcoming bilingual study content."
+        "body": "Switch languages anytime across the interface and bilingual study content."
       },
       "verified": {
         "title": "Official Sources Only",
@@ -73,8 +203,8 @@
     }
   },
   "footer": {
-    "platformStatus": "Pariksha Prep — Free, open-source bilingual exam preparation platform (Phase 0 Foundation).",
-    "disclaimer": "No fake stats, no locked content, and no invented exam dates. All exam data will cite verified official sources."
+    "platformStatus": "Pariksha Prep — Free, open-source bilingual exam preparation platform (Phase 1: Exam Hubs & Syllabi).",
+    "disclaimer": "No fake stats, no locked content, and no invented exam dates. All exam data cites verified official sources."
   },
   "meta": {
     "homeTitle": "Pariksha Prep — Free Bilingual Exam Preparation",

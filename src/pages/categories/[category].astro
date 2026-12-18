@@ -1,0 +1,316 @@
+---
+import BaseLayout from '@/components/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import {
+  EXAM_CATEGORIES,
+  getExamStageSummary,
+  getExamsByCategory,
+  type CategoryMeta,
+} from '@/lib/content';
+import { formatMessage, t } from '@/lib/i18n';
+
+export function getStaticPaths() {
+  return EXAM_CATEGORIES.map((category) => ({
+    params: { category: category.id },
+    props: { category },
+  }));
+}
+
+interface Props {
+  category: CategoryMeta;
+}
+
+const { category } = Astro.props;
+const exams = getExamsByCategory(category.id);
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const canonicalPath = `${base}categories/${category.id}/`;
+const siteOrigin = Astro.site
+  ? Astro.site.toString().replace(/\/$/, '')
+  : 'https://satwinder777.github.io';
+
+const catNameEn = t('en', `categories.items.${category.i18nKey}.name`);
+const catNameHi = t('hi', `categories.items.${category.i18nKey}.name`);
+const catDescEn = t('en', `categories.items.${category.i18nKey}.description`);
+const catDescHi = t('hi', `categories.items.${category.i18nKey}.description`);
+
+const titleEn = `${catNameEn} ${t('en', 'categories.metaTitleSuffix')}`;
+const titleHi = `${catNameHi} ${t('hi', 'categories.metaTitleSuffix')}`;
+const descriptionEn = `${t('en', 'categories.metaDescriptionPrefix')} ${catNameEn}. ${catDescEn}`;
+const descriptionHi = `${t('hi', 'categories.metaDescriptionPrefix')} ${catNameHi}। ${catDescHi}`;
+
+const countKey =
+  exams.length === 0
+    ? 'categories.examCountZero'
+    : exams.length === 1
+      ? 'categories.examCountSingular'
+      : 'categories.examCountPlural';
+const countLabelEn = formatMessage(t('en', countKey), { count: exams.length });
+const countLabelHi = formatMessage(t('hi', countKey), { count: exams.length });
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: t('en', 'nav.home'),
+        item: `${siteOrigin}${base}`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: catNameEn,
+        item: `${siteOrigin}${canonicalPath}`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: titleEn,
+    description: descriptionEn,
+    url: `${siteOrigin}${canonicalPath}`,
+  },
+];
+---
+
+<BaseLayout
+  titleEn={titleEn}
+  titleHi={titleHi}
+  descriptionEn={descriptionEn}
+  descriptionHi={descriptionHi}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs
+    items={[
+      {
+        labelEn: t('en', 'nav.home'),
+        labelHi: t('hi', 'nav.home'),
+        href: base,
+        i18nKey: 'nav.home',
+      },
+      {
+        labelEn: catNameEn,
+        labelHi: catNameHi,
+        i18nKey: `categories.items.${category.i18nKey}.name`,
+      },
+    ]}
+  />
+
+  <section class="border-b border-slate-200 bg-white py-8 sm:py-12 dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-wrap items-center gap-3">
+        <span
+          class={`inline-flex items-center rounded-md px-2.5 py-1 text-xs font-semibold ${category.accentClass}`}
+          data-bilingual-en={countLabelEn}
+          data-bilingual-hi={countLabelHi}
+        >
+          {countLabelEn}
+        </span>
+      </div>
+
+      <h1
+        class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50"
+        data-i18n={`categories.items.${category.i18nKey}.name`}
+      >
+        {catNameEn}
+      </h1>
+      <p
+        class="mt-2 max-w-2xl text-base text-slate-700 dark:text-slate-300"
+        data-i18n={`categories.items.${category.i18nKey}.description`}
+      >
+        {catDescEn}
+      </p>
+    </div>
+  </section>
+
+  <section class="py-8 sm:py-12">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      {exams.length === 0 ? (
+        <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8 dark:border-slate-800 dark:bg-slate-900">
+          <h2
+            class="text-xl font-bold text-slate-900 dark:text-slate-50"
+            data-i18n="categories.emptyTitle"
+          >
+            {t('en', 'categories.emptyTitle')}
+          </h2>
+          <p
+            class="mt-2 max-w-2xl text-sm leading-relaxed text-slate-700 sm:text-base dark:text-slate-300"
+            data-i18n="categories.emptyBody"
+          >
+            {t('en', 'categories.emptyBody')}
+          </p>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a
+              href={`${base}categories/police-defence/`}
+              class="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-blue-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-blue-800 dark:bg-blue-500 dark:text-slate-950 dark:hover:bg-blue-400"
+              data-i18n="categories.viewLaunchExams"
+            >
+              {t('en', 'categories.viewLaunchExams')}
+            </a>
+            <a
+              href={base}
+              class="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-900 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+              data-i18n="categories.backToHome"
+            >
+              {t('en', 'categories.backToHome')}
+            </a>
+          </div>
+        </div>
+      ) : (
+        <div class="grid grid-cols-1 gap-5 lg:grid-cols-2">
+          {exams.map((exam) => {
+            const summary = getExamStageSummary(exam);
+            const vacanciesEn =
+              typeof exam.eligibility.vacancies === 'number'
+                ? String(exam.eligibility.vacancies)
+                : exam.eligibility.vacancies.en;
+            const vacanciesHi =
+              typeof exam.eligibility.vacancies === 'number'
+                ? String(exam.eligibility.vacancies)
+                : exam.eligibility.vacancies.hi;
+
+            return (
+              <article
+                data-exam-card={exam.id}
+                class="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900"
+              >
+                <div class="space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    {exam.conducting_body && (
+                      <p class="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                        <span data-i18n="launchExams.conductingBodyLabel">
+                          {t('en', 'launchExams.conductingBodyLabel')}
+                        </span>
+                        :{' '}
+                        <span
+                          data-bilingual-en={exam.conducting_body.en}
+                          data-bilingual-hi={exam.conducting_body.hi}
+                        >
+                          {exam.conducting_body.en}
+                        </span>
+                      </p>
+                    )}
+
+                    {exam.last_verified && (
+                      <span class="inline-flex items-center gap-1 rounded-md border border-emerald-300 bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200">
+                        <span data-i18n="citations.lastVerified">
+                          {t('en', 'citations.lastVerified')}
+                        </span>
+                        : <strong>{exam.last_verified}</strong>
+                      </span>
+                    )}
+                  </div>
+
+                  <h2
+                    class="text-xl font-bold break-words text-slate-900 dark:text-slate-50"
+                    data-bilingual-en={exam.name.en}
+                    data-bilingual-hi={exam.name.hi}
+                  >
+                    {exam.name.en}
+                  </h2>
+
+                  {exam.description && (
+                    <p
+                      class="text-sm leading-relaxed break-words text-slate-700 dark:text-slate-300"
+                      data-bilingual-en={exam.description.en}
+                      data-bilingual-hi={exam.description.hi}
+                    >
+                      {exam.description.en}
+                    </p>
+                  )}
+
+                  <dl class="grid grid-cols-3 gap-2 rounded-lg border border-slate-200 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-950/60">
+                    <div>
+                      <dt
+                        class="text-xs font-medium text-slate-600 dark:text-slate-300"
+                        data-i18n="launchExams.stagesLabel"
+                      >
+                        {t('en', 'launchExams.stagesLabel')}
+                      </dt>
+                      <dd class="mt-0.5 text-sm font-bold text-slate-900 dark:text-slate-100">
+                        {summary.stageCount}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt
+                        class="text-xs font-medium text-slate-600 dark:text-slate-300"
+                        data-i18n="launchExams.questionsLabel"
+                      >
+                        {t('en', 'launchExams.questionsLabel')}
+                      </dt>
+                      <dd class="mt-0.5 text-sm font-bold text-slate-900 dark:text-slate-100">
+                        {summary.totalQuestions}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt
+                        class="text-xs font-medium text-slate-600 dark:text-slate-300"
+                        data-i18n="launchExams.durationLabel"
+                      >
+                        {t('en', 'launchExams.durationLabel')}
+                      </dt>
+                      <dd class="mt-0.5 text-sm font-bold text-slate-900 dark:text-slate-100">
+                        {summary.totalDurationMin}{' '}
+                        <span data-i18n="examHub.overview.table.minutes">
+                          {t('en', 'examHub.overview.table.minutes')}
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs dark:border-slate-800 dark:bg-slate-950/60">
+                    <span
+                      class="font-bold text-slate-800 dark:text-slate-200"
+                      data-i18n="launchExams.vacanciesLabel"
+                    >
+                      {t('en', 'launchExams.vacanciesLabel')}
+                    </span>
+                    :{' '}
+                    <span
+                      class="break-words text-slate-700 dark:text-slate-300"
+                      data-bilingual-en={vacanciesEn}
+                      data-bilingual-hi={vacanciesHi}
+                    >
+                      {vacanciesEn}
+                    </span>
+                  </div>
+                </div>
+
+                <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+                  {exam.source_url && (
+                    <a
+                      href={exam.source_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex min-h-[44px] items-center text-xs font-semibold text-blue-700 hover:underline dark:text-blue-300"
+                    >
+                      <span data-i18n="citations.officialSource">
+                        {t('en', 'citations.officialSource')}
+                      </span>
+                      <span aria-hidden="true">&nbsp;↗</span>
+                    </a>
+                  )}
+
+                  <a
+                    href={`${base}exams/${exam.id}/`}
+                    data-testid={`open-exam-${exam.id}`}
+                    class="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-800 dark:bg-blue-500 dark:text-slate-950 dark:hover:bg-blue-400"
+                  >
+                    <span data-i18n="launchExams.openHub">{t('en', 'launchExams.openHub')}</span>
+                    <span aria-hidden="true">&nbsp;→</span>
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

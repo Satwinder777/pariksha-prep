@@ -173,7 +173,7 @@
     - `tsc --noEmit` passes with zero `any`.
     - Pure functions work deterministically for any valid `Syllabus` and `Record<string, TopicProgressState>`.
 
-- [ ] **P1-04 (A2 — Frontend UI): Home links, Category pages, Exam Hub, Syllabus Tree, SEO & Sitemap**
+- [x] **P1-04 (A2 — Frontend UI): Home links, Category pages, Exam Hub, Syllabus Tree, SEO & Sitemap**
   - **Branch:** `feat/phase1-exam-hub-ui`
   - **Scope / Owned paths:** `src/pages/`, `src/components/`, `src/i18n/`, `src/lib/`, `src/styles/`
   - **Deliverables:**
