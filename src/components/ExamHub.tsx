@@ -491,7 +491,7 @@ export default function ExamHub({ exam, syllabus }: ExamHubProps) {
                         {pickBilingual(item.label, lang)}
                       </p>
                       {isTodo ? (
-                        <span className="inline-flex shrink-0 items-center rounded-md border border-amber-400 bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-950 dark:border-amber-600 dark:bg-amber-900/70 dark:text-amber-100">
+                        <span className="inline-flex max-w-full items-center rounded-md border border-amber-400 bg-amber-100 px-2.5 py-0.5 text-xs font-bold break-words whitespace-normal text-amber-950 dark:border-amber-600 dark:bg-amber-900/70 dark:text-amber-100">
                           {t(lang, 'examHub.overview.todoNoticeTitle')}
                         </span>
                       ) : (
