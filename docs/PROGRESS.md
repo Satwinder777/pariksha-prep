@@ -122,7 +122,7 @@
     - Validator negative test reliably fails on deliberately broken sample fixtures.
     - RLS check fails if a test migration omits `ENABLE ROW LEVEL SECURITY`.
 
-- [ ] **P0-08 (A8 — Docs/Security): README, Contributor Guide, Content Guide v0 & SECURITY.md**
+- [x] **P0-08 (A8 — Docs/Security): README, Contributor Guide, Content Guide v0 & SECURITY.md**
   - **Branch:** `feat/phase0-docs-security`
   - **Scope / Owned paths:** `README.md`, `SECURITY.md`, `docs/CONTRIBUTING.md`, `docs/CONTENT_GUIDE.md`
   - **Deliverables:**
