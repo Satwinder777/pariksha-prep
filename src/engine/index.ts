@@ -72,3 +72,20 @@ export function getQuestionPaletteState(
 
   return 'not-answered';
 }
+
+export {
+  computeSyllabusProgress,
+  computeTopicProgressStats,
+  flattenSyllabusTopics,
+  toggleTopicStatus,
+} from './syllabus-progress';
+
+export type {
+  ChapterProgressSummary,
+  ProgressStats,
+  ReadonlyTopicProgressMap,
+  SubjectProgressSummary,
+  SyllabusProgressSummary,
+  TopicProgressEntry,
+  TopicProgressMap,
+} from './syllabus-progress';

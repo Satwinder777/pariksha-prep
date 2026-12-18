@@ -164,7 +164,7 @@
     - Every factual block includes official `source_url` and `last_verified` (`2026-12-18`).
     - `npm run content:validate` exits 0 with zero errors.
 
-- [ ] **P1-03 (A3 — CBT/Practice Engine): Pure TypeScript syllabus progress engine**
+- [x] **P1-03 (A3 — CBT/Practice Engine): Pure TypeScript syllabus progress engine**
   - **Branch:** `feat/phase1-syllabus-progress`
   - **Scope / Owned paths:** `src/engine/`, `src/types/`
   - **Deliverables:**
