@@ -41,7 +41,7 @@
     - Folder ownership and handoff rules leave zero ambiguity across A1–A8.
     - Branch rules documented/applied for `main` and `feat/phase0-<task>` workflow.
 
-- [ ] **P0-02 (A3 — CBT/Practice Engine): Strict TypeScript config & shared domain types**
+- [x] **P0-02 (A3 — CBT/Practice Engine): Strict TypeScript config & shared domain types**
   - **Branch:** `feat/phase0-types-engine`
   - **Scope / Owned paths:** `src/types/`, `src/engine/`, `tsconfig.json`
   - **Deliverables:**
