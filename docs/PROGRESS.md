@@ -10,7 +10,7 @@
 | Phase | Name | Status | Exit Gate | PO Sign-off |
 | --- | --- | --- | --- | --- |
 | **Phase 0** | Foundation | Completed (Live & verified) | PO opens live Pages URL and approves | Approved (2026-12-18) |
-| **Phase 1** | Exam hub and syllabus | In Progress | PO verifies exam facts against official notices | Pending |
+| **Phase 1** | Exam hub and syllabus | Exit Gate (Awaiting PO sign-off) | PO verifies exam facts against official notices | Pending |
 | **Phase 2** | Notes and practice | Not started | PO reviews sample content quality | Pending |
 | **Phase 3** | CBT mock engine | Not started | PO takes a full mock end to end on phone and desktop | Pending |
 | **Phase 4** | Accounts, sync and rank | Not started | PO and A8 sign off security checklist | Pending |
@@ -189,7 +189,7 @@
     - Language toggle switches UI and exam/syllabus copy between English & Hindi.
     - All interactive targets >= 44px; clean on 360px mobile & desktop.
 
-- [ ] **P1-05 (A7 — QA/Test): Syllabus progress unit tests, fixture migration & Phase 1 E2E suite**
+- [x] **P1-05 (A7 — QA/Test): Syllabus progress unit tests, fixture migration & Phase 1 E2E suite**
   - **Branch:** `feat/phase1-qa-tests`
   - **Scope / Owned paths:** `tests/`, `e2e/`
   - **Deliverables:**

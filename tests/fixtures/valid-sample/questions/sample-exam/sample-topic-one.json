@@ -1,0 +1,77 @@
+[
+  {
+    "id": "q-sample-0001",
+    "exam_ids": ["sample-exam"],
+    "topic_id": "sample-topic-one",
+    "type": "single",
+    "difficulty": "easy",
+    "expected_time_sec": 30,
+    "text": {
+      "en": "Synthetic sample: What is $12 + 18$?",
+      "hi": "सिंथेटिक नमूना: $12 + 18$ का मान क्या है?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "28",
+          "hi": "28"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "30",
+          "hi": "30"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "32",
+          "hi": "32"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "36",
+          "hi": "36"
+        }
+      }
+    ],
+    "answer": ["b"],
+    "explanation": {
+      "en": "Adding $12$ and $18$ gives $12 + 18 = 30$.",
+      "hi": "$12$ और $18$ को जोड़ने पर $12 + 18 = 30$ प्राप्त होता है।"
+    },
+    "source": "original",
+    "status": "published",
+    "author": "pariksha-team",
+    "reviewer": "pariksha-reviewer"
+  },
+  {
+    "id": "q-sample-0002",
+    "exam_ids": ["sample-exam"],
+    "topic_id": "sample-topic-one",
+    "type": "numerical",
+    "difficulty": "medium",
+    "expected_time_sec": 45,
+    "text": {
+      "en": "Synthetic sample: Evaluate $2^3 + 4$.",
+      "hi": "सिंथेटिक नमूना: $2^3 + 4$ का मान ज्ञात कीजिए।"
+    },
+    "answer": {
+      "value": 12,
+      "tolerance": 0
+    },
+    "explanation": {
+      "en": "Since $2^3 = 8$, we have $8 + 4 = 12$.",
+      "hi": "चूँकि $2^3 = 8$, इसलिए $8 + 4 = 12$ होगा।"
+    },
+    "source": "original",
+    "status": "published",
+    "author": "pariksha-team",
+    "reviewer": "pariksha-reviewer"
+  }
+]

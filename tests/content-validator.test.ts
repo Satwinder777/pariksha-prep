@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -10,15 +11,34 @@ function fixtureDir(name: string): string {
 }
 
 describe('content validator positive and negative fixtures', () => {
-  it('validates the repository content directory with zero errors', async () => {
+  it('validates the repository content directory with launch exams and zero errors', async () => {
     const result = await validateContentDirectory('content');
 
     expect(result.valid).toBe(true);
     expect(result.errors).toEqual([]);
-    expect(result.summary.exams).toBeGreaterThanOrEqual(1);
-    expect(result.summary.syllabi).toBeGreaterThanOrEqual(1);
-    expect(result.summary.questions).toBeGreaterThanOrEqual(1);
-    expect(result.summary.tests).toBeGreaterThanOrEqual(1);
+    expect(result.summary.exams).toBeGreaterThanOrEqual(2);
+    expect(result.summary.syllabi).toBeGreaterThanOrEqual(2);
+    expect(
+      existsSync(path.resolve(process.cwd(), 'content/exams/punjab-police-constable/exam.json')),
+    ).toBe(true);
+    expect(
+      existsSync(
+        path.resolve(process.cwd(), 'content/exams/chandigarh-police-constable-it/exam.json'),
+      ),
+    ).toBe(true);
+  });
+
+  it('validates the complete synthetic sample fixture (exam + syllabus + questions + test)', async () => {
+    const result = await validateContentDirectory(fixtureDir('valid-sample'));
+
+    expect(result.valid).toBe(true);
+    expect(result.errors).toEqual([]);
+    expect(result.summary).toMatchObject({
+      exams: 1,
+      syllabi: 1,
+      questions: 4,
+      tests: 1,
+    });
   });
 
   it('rejects missing Hindi translation when lang_only is not set', async () => {

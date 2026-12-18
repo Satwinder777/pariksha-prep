@@ -1,0 +1,50 @@
+{
+  "exam_id": "sample-exam",
+  "stage_id": "prelims",
+  "exam_ids": ["sample-exam"],
+  "subjects": [
+    {
+      "id": "sample-subject",
+      "name": {
+        "en": "Sample Subject",
+        "hi": "नमूना विषय"
+      },
+      "exam_ids": ["sample-exam"],
+      "weightage": 100,
+      "chapters": [
+        {
+          "id": "sample-chapter",
+          "name": {
+            "en": "Sample Chapter",
+            "hi": "नमूना अध्याय"
+          },
+          "exam_ids": ["sample-exam"],
+          "weightage": 100,
+          "topics": [
+            {
+              "id": "sample-topic-one",
+              "name": {
+                "en": "Sample Topic One (Arithmetic Basics)",
+                "hi": "नमूना विषय एक (अंकगणित मूल बातें)"
+              },
+              "exam_ids": ["sample-exam"],
+              "weightage": 50
+            },
+            {
+              "id": "sample-topic-two",
+              "name": {
+                "en": "Sample Topic Two (Number Patterns)",
+                "hi": "नमूना विषय दो (संख्या पैटर्न)"
+              },
+              "exam_ids": ["sample-exam"],
+              "weightage": 50
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_url": "https://example.invalid/sample-phase0-fixture",
+  "last_verified": "2026-12-18",
+  "status": "published"
+}
