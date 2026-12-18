@@ -9,7 +9,7 @@
 
 | Phase | Name | Status | Exit Gate | PO Sign-off |
 | --- | --- | --- | --- | --- |
-| **Phase 0** | Foundation | In Progress (Phase 0 approved) | PO opens live Pages URL and approves | Pending |
+| **Phase 0** | Foundation | Exit Gate (Awaiting PO sign-off) | PO opens live Pages URL and approves | Pending |
 | **Phase 1** | Exam hub and syllabus | Not started | PO verifies exam facts against official notices | Pending |
 | **Phase 2** | Notes and practice | Not started | PO reviews sample content quality | Pending |
 | **Phase 3** | CBT mock engine | Not started | PO takes a full mock end to end on phone and desktop | Pending |
@@ -93,7 +93,7 @@
     - `profiles` table enables RLS and restricts `SELECT`/`INSERT`/`UPDATE` to `auth.uid() = id`.
     - No question tables in DB; no secrets or service keys in repository.
 
-- [ ] **P0-06 (A6 — Automation/DevOps): GitHub Actions CI & GitHub Pages deploy**
+- [x] **P0-06 (A6 — Automation/DevOps): GitHub Actions CI & GitHub Pages deploy**
   - **Branch:** `feat/phase0-ci-cd`
   - **Scope / Owned paths:** `.github/workflows/`
   - **Deliverables:**
