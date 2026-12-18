@@ -9,8 +9,8 @@
 
 | Phase | Name | Status | Exit Gate | PO Sign-off |
 | --- | --- | --- | --- | --- |
-| **Phase 0** | Foundation | Exit Gate (Awaiting PO sign-off) | PO opens live Pages URL and approves | Pending |
-| **Phase 1** | Exam hub and syllabus | Not started | PO verifies exam facts against official notices | Pending |
+| **Phase 0** | Foundation | Completed (Live & verified) | PO opens live Pages URL and approves | Approved (2026-12-18) |
+| **Phase 1** | Exam hub and syllabus | In Progress | PO verifies exam facts against official notices | Pending |
 | **Phase 2** | Notes and practice | Not started | PO reviews sample content quality | Pending |
 | **Phase 3** | CBT mock engine | Not started | PO takes a full mock end to end on phone and desktop | Pending |
 | **Phase 4** | Accounts, sync and rank | Not started | PO and A8 sign off security checklist | Pending |
@@ -136,7 +136,72 @@
 
 ---
 
-## Upcoming Phases (Summary Only — Do Not Start Until Phase 0 Sign-Off)
+## Phase 1: Exam Hub and Syllabus — Task & Issue Breakdown
+
+**Goal:** Users can browse categories, exams, and interactive syllabi backed by official notifications.  
+**Acceptance (PRD Section 13):** Every exam page statically generated; syllabus ticks persist after refresh; all facts show source and `last_verified` date.  
+**Exit Gate:** PO verifies exam facts against official notices.
+
+### Issue Checklist
+
+- [x] **P1-01 (A1 — Architect/Planner): Phase 1 kickoff, DEC-006..008 & task breakdown**
+  - **Branch:** `feat/phase1-exam-hub` (kickoff commit)
+  - **Scope / Owned paths:** `docs/DECISIONS.md`, `docs/PROGRESS.md`
+  - **Acceptance Criteria:**
+    - `OPEN-01` resolved with official source URLs recorded in `docs/DECISIONS.md`.
+    - Phase 1 issues (`P1-01`..`P1-05`) assigned across `A1`, `A5`, `A3`, `A2`, `A7` with explicit acceptance criteria.
+
+- [ ] **P1-02 (A5 — Content Pipeline): Official `exam.json` and `syllabus.json` for 2 launch exams**
+  - **Branch:** `feat/phase1-launch-exams-content`
+  - **Scope / Owned paths:** `content/`, `scripts/`
+  - **Deliverables:**
+    - `content/exams/punjab-police-constable/exam.json` & `syllabus.json` extracted strictly from official Punjab Police Advt. PDF
+    - `content/exams/chandigarh-police-constable-it/exam.json` & `syllabus.json` extracted strictly from official Chandigarh Police Recruitment Notice, Standing Order 57/2024, and Tier-II Syllabus PDFs
+    - Move synthetic `sample-exam` out of `content/` so production site renders only verified exams (coordinated with A7 fixture move)
+    - Update `scripts/content-stats.ts` / validator if needed for exams with empty Phase 1 question sets
+  - **Acceptance Criteria:**
+    - Zero invented dates, vacancies, marks, or syllabus topics; uncertain items explicitly marked `TODO-CONTENT` with source needed.
+    - Every factual block includes official `source_url` and `last_verified` (`2026-12-18`).
+    - `npm run content:validate` exits 0 with zero errors.
+
+- [ ] **P1-03 (A3 — CBT/Practice Engine): Pure TypeScript syllabus progress engine**
+  - **Branch:** `feat/phase1-syllabus-progress`
+  - **Scope / Owned paths:** `src/engine/`, `src/types/`
+  - **Deliverables:**
+    - `src/engine/syllabus-progress.ts` (and re-export in `src/engine/index.ts`): pure functions to toggle/set topic status (`not_started` | `in_progress` | `completed`), flatten/count syllabus topics, and compute topic/chapter/subject/exam completion percentages with zero UI or `localStorage` coupling
+  - **Acceptance Criteria:**
+    - `tsc --noEmit` passes with zero `any`.
+    - Pure functions work deterministically for any valid `Syllabus` and `Record<string, TopicProgressState>`.
+
+- [ ] **P1-04 (A2 — Frontend UI): Home links, Category pages, Exam Hub, Syllabus Tree, SEO & Sitemap**
+  - **Branch:** `feat/phase1-exam-hub-ui`
+  - **Scope / Owned paths:** `src/pages/`, `src/components/`, `src/i18n/`, `src/lib/`, `src/styles/`
+  - **Deliverables:**
+    - Content loader helper in `src/lib/content.ts` reading `content/exams/*/exam.json` and `syllabus.json` at build time
+    - Home page updated: category cards link to `/pariksha-prep/categories/<category>/`, honest exam counts per category, quick links to launch exams (zero fake stats)
+    - Category pages (`src/pages/categories/[category].astro`): list exams in category with official short summary, vacancies, last-verified badge, and link to Exam Hub (empty categories show honest Phase 1+ status)
+    - Exam Hub pages (`src/pages/exams/[examId].astro`): Breadcrumbs, Overview, Eligibility/Fee/Vacancies, Stage & Pattern table, Important Dates, Official Links (every fact section displays `source_url` + `last_verified` date + `TODO-CONTENT` notice if applicable), Interactive Bilingual Syllabus Tree React island (`SyllabusTree.tsx`) with per-topic status/checkbox persisted in `localStorage`, and Tabs (`Overview`, `Syllabus`, `Notes`, `Practice`, `Mock Tests`, `PYPs`, `Updates`)
+    - Bilingual dictionaries (`en.json`, `hi.json`) updated for all new UI labels; language toggle updates rendered exam/syllabus bilingual content dynamically
+    - SEO `<title>`, `<meta description>`, `<link rel="canonical">`, JSON-LD structured data, and static `src/pages/sitemap.xml.ts`
+  - **Acceptance Criteria:**
+    - Static build generates Home, 6 category pages, 2 exam hub pages, and `sitemap.xml` under `/pariksha-prep/`.
+    - Syllabus topic ticks persist across `page.reload()`.
+    - Language toggle switches UI and exam/syllabus copy between English & Hindi.
+    - All interactive targets >= 44px; clean on 360px mobile & desktop.
+
+- [ ] **P1-05 (A7 — QA/Test): Syllabus progress unit tests, fixture migration & Phase 1 E2E suite**
+  - **Branch:** `feat/phase1-qa-tests`
+  - **Scope / Owned paths:** `tests/`, `e2e/`
+  - **Deliverables:**
+    - Move `sample-exam` positive fixture into `tests/fixtures/valid-sample/` and test both `tests/fixtures/valid-sample/` and `content/` in `tests/content-validator.test.ts`
+    - `tests/syllabus-progress.test.ts` achieving 90%+ (target 100%) coverage on `src/engine/syllabus-progress.ts`
+    - `e2e/exam-hub.spec.ts` verifying Home → Category → Exam Hub navigation, all facts showing official source link & `last_verified`, interactive Syllabus Tree tick persistence across `page.reload()`, Hindi/English toggle on Exam Hub, 360px mobile & desktop layouts, zero console errors, `@axe-core/playwright` WCAG AA pass, and desktop + 360px mobile screenshots
+  - **Acceptance Criteria:**
+    - `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm run content:validate`, `npm run test:coverage` (90%+ on `src/engine/`), `npm run build`, and `npm run test:e2e` all pass.
+
+---
+
+## Upcoming Phases (Summary Only — Do Not Start Until Phase 1 Sign-Off)
 
 - **Phase 1:** Exam hub and syllabus (A5, A2, A3, A7) — *Blocked on Phase 0 exit gate + PO providing official notifications for 2 launch exams.*
 - **Phase 2:** Notes and practice (A5, A2, A3, A7)
