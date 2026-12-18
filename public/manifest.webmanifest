@@ -1,0 +1,25 @@
+{
+  "name": "Pariksha Prep",
+  "short_name": "Pariksha Prep",
+  "description": "Free, bilingual exam preparation platform for Indian competitive exams.",
+  "start_url": "/pariksha-prep/",
+  "scope": "/pariksha-prep/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/pariksha-prep/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pariksha-prep/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

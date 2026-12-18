@@ -1,0 +1,83 @@
+{
+  "brand": "Pariksha Prep",
+  "tagline": "One Platform. Full Exam Journey.",
+  "skipToContent": "Skip to main content",
+  "nav": {
+    "home": "Home",
+    "phaseBadge": "Phase 0 Foundation"
+  },
+  "controls": {
+    "languageLabel": "Switch language",
+    "languageToggleAria": "Switch UI language between English and Hindi",
+    "themeLabel": "Toggle colour theme",
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme",
+    "themeLight": "Light",
+    "themeDark": "Dark"
+  },
+  "hero": {
+    "badge": "Free & Open Bilingual Platform",
+    "title": "Prepare for Indian Competitive Exams in One Place",
+    "subtitle": "Follow a structured path from exam discovery to revision without juggling scattered websites or locked content.",
+    "journeyLabel": "Complete Preparation Journey",
+    "journey": "Discover → Syllabus → Learn → Practice → Mock Test → Analyse → Revise → Apply",
+    "phaseNoticeTitle": "Phase 0 Skeleton Active",
+    "phaseNoticeBody": "This foundation build establishes the bilingual UI, theme system, and static architecture. Exam hubs, syllabi, notes, and mock tests will be added starting in Phase 1 from verified official notifications."
+  },
+  "categories": {
+    "heading": "Launch Exam Categories",
+    "subheading": "All six launch categories are supported by configuration. Exam hubs and verified syllabi arrive in Phase 1.",
+    "statusComing": "Coming in Phase 1",
+    "items": {
+      "bank": {
+        "name": "Bank",
+        "description": "PO, Clerk & Specialist Officer exam preparation"
+      },
+      "ssc": {
+        "name": "SSC",
+        "description": "Combined Graduate, Higher Secondary & Selection Posts"
+      },
+      "railway": {
+        "name": "Railway",
+        "description": "NTPC, Group D & Technical recruitment tracks"
+      },
+      "teaching": {
+        "name": "Teaching",
+        "description": "CTET, TET & state-level educator eligibility"
+      },
+      "policeDefence": {
+        "name": "Police / Defence",
+        "description": "Constable, SI, CAPF & defence entrance preparation"
+      },
+      "engineering": {
+        "name": "Engineering",
+        "description": "GATE, SSC JE & technical core concept practice"
+      }
+    }
+  },
+  "principles": {
+    "heading": "Built for Real Aspirants",
+    "items": {
+      "free": {
+        "title": "100% Free Core Access",
+        "body": "No content hidden behind paywalls or mandatory login. Practice and read freely on any device."
+      },
+      "bilingual": {
+        "title": "Hindi & English Native",
+        "body": "Switch languages anytime across the interface and upcoming bilingual study content."
+      },
+      "verified": {
+        "title": "Official Sources Only",
+        "body": "Every exam fact, date, and syllabus entry cites an official source and verification date—never invented numbers."
+      }
+    }
+  },
+  "footer": {
+    "platformStatus": "Pariksha Prep — Free, open-source bilingual exam preparation platform (Phase 0 Foundation).",
+    "disclaimer": "No fake stats, no locked content, and no invented exam dates. All exam data will cite verified official sources."
+  },
+  "meta": {
+    "homeTitle": "Pariksha Prep — Free Bilingual Exam Preparation",
+    "homeDescription": "Free, bilingual (English & Hindi) exam preparation platform for Indian competitive exams: Discover, Syllabus, Learn, Practice, Mock Test, Analyse, Revise, Apply."
+  }
+}

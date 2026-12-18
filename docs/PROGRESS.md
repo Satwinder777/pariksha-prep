@@ -53,7 +53,7 @@
     - Zero `any` usage without explanatory comment.
     - Types match A5 Zod schema fields 1:1.
 
-- [ ] **P0-03 (A2 — Frontend UI): Astro + React + Tailwind + i18n + theme + PWA scaffold**
+- [x] **P0-03 (A2 — Frontend UI): Astro + React + Tailwind + i18n + theme + PWA scaffold**
   - **Branch:** `feat/phase0-astro-scaffold`
   - **Scope / Owned paths:** `astro.config.mjs`, `src/pages/`, `src/components/`, `src/styles/`, `src/i18n/`, `src/lib/`, `public/`
   - **Deliverables:**

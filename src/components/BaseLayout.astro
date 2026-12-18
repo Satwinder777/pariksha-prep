@@ -1,0 +1,95 @@
+---
+import '@/styles/global.css';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import { t } from '@/lib/i18n';
+
+interface Props {
+  titleKey?: string;
+  descriptionKey?: string;
+  title?: string;
+  description?: string;
+}
+
+const {
+  titleKey = 'meta.homeTitle',
+  descriptionKey = 'meta.homeDescription',
+  title = t('en', titleKey),
+  description = t('en', descriptionKey),
+} = Astro.props;
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+---
+
+<!doctype html>
+<html lang="en" data-lang="en" data-title-key={titleKey} data-desc-key={descriptionKey}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1d4ed8" />
+    <link rel="manifest" href={`${base}manifest.webmanifest`} />
+    <link rel="icon" type="image/svg+xml" href={`${base}icons/icon-192.svg`} />
+    <script is:inline>
+      (function () {
+        try {
+          const savedTheme = localStorage.getItem('pariksha-theme');
+          const prefersDark =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const theme =
+            savedTheme === 'light' || savedTheme === 'dark'
+              ? savedTheme
+              : prefersDark
+                ? 'dark'
+                : 'light';
+          const root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          root.dataset.theme = theme;
+          root.style.colorScheme = theme;
+
+          const savedLang = localStorage.getItem('pariksha-lang');
+          const lang = savedLang === 'en' || savedLang === 'hi' ? savedLang : 'en';
+          root.lang = lang;
+          root.dataset.lang = lang;
+        } catch {
+          // Ignore storage errors in restricted environments
+        }
+      })();
+    </script>
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:inline-flex focus:min-h-[44px] focus:items-center focus:rounded-lg focus:bg-blue-700 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+      data-i18n="skipToContent"
+    >
+      {t('en', 'skipToContent')}
+    </a>
+    <Header />
+    <main id="main-content" class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+
+    <script>
+      import { applyLanguageToDom, getSavedLanguage } from '@/lib/i18n';
+
+      applyLanguageToDom(getSavedLanguage());
+    </script>
+
+    <script
+      is:inline
+      define:vars={{ swPath: `${base}sw.js`, swScope: base, isProd: import.meta.env.PROD }}
+    >
+      if (isProd && 'serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register(swPath, { scope: swScope }).catch(function () {
+            // Service worker registration is progressive enhancement only
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

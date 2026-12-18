@@ -1,0 +1,32 @@
+---
+import LanguageToggle from '@/components/LanguageToggle';
+import ThemeToggle from '@/components/ThemeToggle';
+import { t } from '@/lib/i18n';
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+---
+
+<header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-xs dark:border-slate-800 dark:bg-slate-900/95">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 sm:px-6">
+    <a
+      href={base}
+      class="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg px-1.5 text-slate-900 transition-colors hover:text-blue-700 dark:text-slate-50 dark:hover:text-blue-400"
+    >
+      <span
+        class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-700 text-sm font-extrabold text-white dark:bg-blue-500 dark:text-slate-950"
+        aria-hidden="true"
+      >
+        PP
+      </span>
+      <span class="text-base font-bold tracking-tight sm:text-lg" data-i18n="brand">
+        {t('en', 'brand')}
+      </span>
+    </a>
+
+    <div class="flex shrink-0 items-center gap-2">
+      <LanguageToggle client:load />
+      <ThemeToggle client:load />
+    </div>
+  </div>
+</header>
