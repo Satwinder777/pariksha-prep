@@ -49,7 +49,7 @@ export default function ThemeToggle() {
       type="button"
       onClick={handleToggle}
       aria-pressed={isDark}
-      aria-label={label}
+      aria-label={`${visibleText} — ${label}`}
       data-testid="theme-toggle"
       className="inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
     >

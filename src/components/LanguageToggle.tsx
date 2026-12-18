@@ -34,7 +34,7 @@ export default function LanguageToggle() {
         type="button"
         onClick={() => handleSelect('en')}
         aria-pressed={lang === 'en'}
-        aria-label="English"
+        aria-label="EN (English)"
         data-testid="lang-en"
         className={`inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center rounded-md px-2.5 text-sm font-semibold transition-colors ${
           lang === 'en'
@@ -48,7 +48,7 @@ export default function LanguageToggle() {
         type="button"
         onClick={() => handleSelect('hi')}
         aria-pressed={lang === 'hi'}
-        aria-label="हिन्दी"
+        aria-label="हिन्दी (Hindi)"
         data-testid="lang-hi"
         className={`inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center rounded-md px-2.5 text-sm font-semibold transition-colors ${
           lang === 'hi'
