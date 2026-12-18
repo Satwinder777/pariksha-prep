@@ -1,0 +1,94 @@
+{
+  "id": "sample-exam",
+  "category": "bank",
+  "name": {
+    "en": "Sample Exam (Phase 0 Synthetic Fixture)",
+    "hi": "नमूना परीक्षा (फ़ेज़ 0 सिंथेटिक फिक्स्चर)"
+  },
+  "short_name": {
+    "en": "Sample Exam",
+    "hi": "नमूना परीक्षा"
+  },
+  "conducting_body": {
+    "en": "Synthetic Phase 0 Fixture (TODO-CONTENT)",
+    "hi": "सिंथेटिक फ़ेज़ 0 फिक्स्चर (TODO-CONTENT)"
+  },
+  "description": {
+    "en": "Synthetic Phase 0 fixture used solely to validate schemas, content tooling, and test pipelines. Not a real exam. TODO-CONTENT: add verified official exams in Phase 1.",
+    "hi": "केवल स्कीमा, कंटेंट टूलिंग और टेस्ट पाइपलाइन सत्यापित करने हेतु प्रयुक्त सिंथेटिक फ़ेज़ 0 फिक्स्चर। यह वास्तविक परीक्षा नहीं है। TODO-CONTENT: फ़ेज़ 1 में सत्यापित आधिकारिक परीक्षाएँ जोड़ें।"
+  },
+  "stages": [
+    {
+      "id": "prelims",
+      "name": {
+        "en": "Stage 1 (Sample)",
+        "hi": "चरण 1 (नमूना)"
+      },
+      "duration_min": 10,
+      "sectional_timing": true,
+      "sectional_lock": false,
+      "sections": [
+        {
+          "id": "sample-section-one",
+          "name": {
+            "en": "Sample Section One",
+            "hi": "नमूना अनुभाग एक"
+          },
+          "questions": 2,
+          "marks_per_q": 1,
+          "negative": 0.25,
+          "duration_min": 5
+        },
+        {
+          "id": "sample-section-two",
+          "name": {
+            "en": "Sample Section Two",
+            "hi": "नमूना अनुभाग दो"
+          },
+          "questions": 2,
+          "marks_per_q": 1,
+          "negative": 0.25,
+          "duration_min": 5
+        }
+      ]
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "en": "TODO-CONTENT (synthetic Phase 0 fixture)",
+      "hi": "TODO-CONTENT (सिंथेटिक फ़ेज़ 0 फिक्स्चर)"
+    },
+    "qualification": {
+      "en": "TODO-CONTENT (synthetic Phase 0 fixture)",
+      "hi": "TODO-CONTENT (सिंथेटिक फ़ेज़ 0 फिक्स्चर)"
+    },
+    "fee": {
+      "en": "TODO-CONTENT (synthetic Phase 0 fixture)",
+      "hi": "TODO-CONTENT (सिंथेटिक फ़ेज़ 0 फिक्स्चर)"
+    },
+    "vacancies": {
+      "en": "TODO-CONTENT (synthetic Phase 0 fixture)",
+      "hi": "TODO-CONTENT (सिंथेटिक फ़ेज़ 0 फिक्स्चर)"
+    },
+    "source": "Synthetic Phase 0 Fixture (TODO-CONTENT)",
+    "source_url": "https://example.invalid/sample-phase0-fixture",
+    "last_verified": "2026-12-18"
+  },
+  "important_links": [
+    {
+      "id": "sample-fixture-reference",
+      "label": {
+        "en": "Synthetic Fixture Placeholder Link (TODO-CONTENT)",
+        "hi": "सिंथेटिक फिक्स्चर प्लेसहोल्डर लिंक (TODO-CONTENT)"
+      },
+      "url": "https://example.invalid/sample-phase0-fixture",
+      "kind": "other",
+      "source": "Synthetic Phase 0 Fixture (TODO-CONTENT)",
+      "source_url": "https://example.invalid/sample-phase0-fixture",
+      "last_verified": "2026-12-18"
+    }
+  ],
+  "status": "published",
+  "source_url": "https://example.invalid/sample-phase0-fixture",
+  "last_verified": "2026-12-18"
+}

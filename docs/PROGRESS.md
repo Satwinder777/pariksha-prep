@@ -104,7 +104,7 @@
     - Deploy workflow publishes static site to `https://satwinder777.github.io/pariksha-prep/`.
     - All assets, styles, and scripts load with HTTP 200 on the live Pages URL.
 
-- [ ] **P0-07 (A7 — QA/Test): Test harnesses, validator negative tests, RLS check & E2E smoke suite**
+- [x] **P0-07 (A7 — QA/Test): Test harnesses, validator negative tests, RLS check & E2E smoke suite**
   - **Branch:** `feat/phase0-qa-tests`
   - **Scope / Owned paths:** `tests/`, `e2e/`, `vitest.config.*`, `playwright.config.*`
   - **Deliverables:**

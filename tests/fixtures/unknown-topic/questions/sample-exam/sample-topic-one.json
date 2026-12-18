@@ -1,0 +1,33 @@
+[
+  {
+    "id": "q-broken-unknown-topic-0001",
+    "exam_ids": ["sample-exam"],
+    "topic_id": "nonexistent-topic-id",
+    "type": "single",
+    "difficulty": "easy",
+    "expected_time_sec": 30,
+    "text": {
+      "en": "Fixture referencing an unknown topic_id.",
+      "hi": "अज्ञात topic_id का संदर्भ देने वाला फिक्स्चर।"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": { "en": "1", "hi": "1" }
+      },
+      {
+        "id": "b",
+        "text": { "en": "2", "hi": "2" }
+      }
+    ],
+    "answer": ["a"],
+    "explanation": {
+      "en": "Option a is 1.",
+      "hi": "विकल्प a का मान 1 है।"
+    },
+    "source": "original",
+    "status": "published",
+    "author": "qa-fixture",
+    "reviewer": "qa-reviewer"
+  }
+]

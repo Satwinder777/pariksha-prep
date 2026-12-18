@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q-broken-missing-hindi-0001",
+    "exam_ids": ["sample-exam"],
+    "topic_id": "sample-topic-one",
+    "type": "single",
+    "difficulty": "easy",
+    "expected_time_sec": 30,
+    "text": {
+      "en": "Fixture with missing Hindi translation and no lang_only flag."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": { "en": "1", "hi": "1" }
+      },
+      {
+        "id": "b",
+        "text": { "en": "2", "hi": "2" }
+      }
+    ],
+    "answer": ["a"],
+    "explanation": {
+      "en": "Option a is 1.",
+      "hi": "विकल्प a का मान 1 है।"
+    },
+    "source": "original",
+    "status": "published",
+    "author": "qa-fixture",
+    "reviewer": "qa-reviewer"
+  }
+]
